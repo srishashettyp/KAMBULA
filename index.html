@@ -4,27 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kambula — The Pride of Tulunadu</title>
-  
-  <!-- Google Fonts for English & Kannada -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Kaushan+Script&family=Noto+Sans+Kannada:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Font Awesome for Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
 
-  <!-- Background Overlay -->
   <div class="bg-overlay"></div>
 
-  <!-- Navigation Bar -->
+  <!-- Top Navigation Bar -->
   <header class="navbar">
     <div class="logo-group">
-      <!-- Check if your logo file is .png, .jpg, or .jpeg -->
-      <img src="images/logo.jpg" alt="Kambula Logo" class="logo-img" />
+      <img src="images/logo.jpeg" alt="Kambula Logo" class="logo-img" />
       <span class="logo-text">Kambula</span>
     </div>
 
@@ -38,17 +32,18 @@
     </nav>
 
     <div class="nav-actions">
-      <button id="langToggle" class="lang-btn" title="Switch Language">
-        <span id="langLabel">ಕನ್ನಡ</span> <i class="fa-solid fa-chevron-down"></i>
+      <button id="langToggle" class="lang-btn" type="button" title="Switch Language">
+        <span id="langLabel">ಕನ್ನಡ</span>
+        <i class="fa-solid fa-chevron-down"></i>
       </button>
       <div class="tulunadu-badge" title="Tulunadu"></div>
     </div>
   </header>
 
   <!-- Main Content -->
-  <main class="container">
-    
-    <!-- Hero Section -->
+  <main id="home" class="container">
+
+    <!-- Hero Title -->
     <section class="hero">
       <h1 class="hero-title">Kambula</h1>
       <div class="hero-subtitle">
@@ -57,8 +52,8 @@
         <span class="line"></span>
       </div>
       <p class="hero-tagline">“Tradition &bull; Strength &bull; Spirit”</p>
-      
-      <a href="#upcoming" class="scroll-down">
+
+      <a href="#upcoming" class="scroll-down" aria-label="Scroll to Upcoming Events">
         <i class="fa-solid fa-arrow-down"></i>
       </a>
     </section>
@@ -75,8 +70,11 @@
         </a>
       </div>
 
-      <p class="events-desc" data-kn="2026–27 ಸಾಲಿನ ಕಂಬಳ ಕೂಟಕ್ಕೆ (ನವೆಂಬರ್ 7, 2026 – ಮೇ 1, 2027) ತನುಮನದಿಂದ ಎಲ್ಲಾ ಆಸಕ್ತರಿಗೆ ಸ್ವಾಗತ." 
-         data-en="Heartfelt welcome to all enthusiasts for the 2026–27 Kambula season (November 7, 2026 – May 1, 2027).">
+      <p
+        class="events-desc"
+        data-kn="2026–27 ಸಾಲಿನ ಕಂಬಳ ಕೂಟಕ್ಕೆ (ನವೆಂಬರ್ 7, 2026 – ಮೇ 1, 2027) ತನುಮನದಿಂದ ಎಲ್ಲಾ ಆಸಕ್ತರಿಗೆ ಸ್ವಾಗತ."
+        data-en="Heartfelt welcome to all enthusiasts for the 2026–27 Kambula season (November 7, 2026 – May 1, 2027)."
+      >
         2026–27 ಸಾಲಿನ ಕಂಬಳ ಕೂಟಕ್ಕೆ (ನವೆಂಬರ್ 7, 2026 – ಮೇ 1, 2027) ತನುಮನದಿಂದ ಎಲ್ಲಾ ಆಸಕ್ತರಿಗೆ ಸ್ವಾಗತ.
       </p>
 
@@ -102,7 +100,7 @@
       </div>
     </section>
 
-    <!-- 4 Feature Cards -->
+    <!-- 4 Highlights -->
     <section class="features-grid">
       <div class="feature-card glass-box">
         <div class="feature-icon"><i class="fa-solid fa-trophy"></i></div>
@@ -128,13 +126,13 @@
   <footer class="footer">
     <p>&copy; 2026–27 <span>Kambula</span>. All Rights Reserved</p>
     <div class="social-icons">
-      <a href="#"><i class="fa-brands fa-youtube"></i></a>
-      <a href="#"><i class="fa-brands fa-instagram"></i></a>
-      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-      <a href="#"><i class="fa-solid fa-globe"></i></a>
+      <a href="#youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#website" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="./script.js"></script>
 </body>
 </html>
