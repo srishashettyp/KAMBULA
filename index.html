@@ -1,74 +1,140 @@
-<!doctype html>
-<html lang="kn">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ಕೂಟಗಳು (Events) | ಕಂಬಳ 2026–27</title>
-  <link rel="icon" type="image/jpeg" href="F:\Srisha\KAMBULA\images/logo.jpeg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kambula — The Pride of Tulunadu</title>
   
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css">
+  <!-- Google Fonts for English & Kannada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Kaushan+Script&family=Noto+Sans+Kannada:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="container nav-bar">
-      <a class="logo" href="../index.html">
-        <link rel="icon" type="image/jpeg" href="F:\Srisha\KAMBULA\images/logo.jpeg">
-        <img src="F:\Srisha\KAMBULA\images/logo.jpeg" alt="ಕಂಬಳ ಲೋಗೋ" class="logo-img">
-        ಕಂಬಳ <span>2026–27</span>
-      </a>
-      <nav aria-label="ಮುಖ್ಯ ಮೆನು">
-        <a href="../index.html">ಮುಖಪುಟ</a>
-        <a href="events.html">ಕೂಟಗಳು</a>
-        <a href="categories.html">ವಿಭಾಗಗಳು</a>
-        <a href="results.html">ಫಲಿತಾಂಶ</a>
-        <a href="rankings.html">ಶ್ರೇಯಾಂಕ</a>
-        <a href="jockeys.html">ಓಟಗಾರರು</a>
-        <a href="buffaloes.html">ಕೋಣಗಳು</a>
-        <a href="gallery.html">ಗ್ಯಾಲರಿ</a>
-        <a href="about.html">ಬಗ್ಗೆ</a>
-      </nav>
+  <!-- Background Overlay -->
+  <div class="bg-overlay"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="logo-group">
+      <!-- Check if your logo file is .png, .jpg, or .jpeg -->
+      <img src="images/logo.jpg" alt="Kambula Logo" class="logo-img" />
+      <span class="logo-text">Kambula</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#home" class="active"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#about">About</a>
+      <a href="#history">History</a>
+      <a href="#events">Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="langToggle" class="lang-btn" title="Switch Language">
+        <span id="langLabel">ಕನ್ನಡ</span> <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="tulunadu-badge" title="Tulunadu"></div>
     </div>
   </header>
 
+  <!-- Main Content -->
   <main class="container">
-    <section class="card-section">
-      <div class="section-header">
-        <h2>ಮುಂಬರುವ ಕಂಬಳ ಕೂಟಗಳು · Upcoming Events</h2>
-        <span class="badge">2026–27 ಋತು</span>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1 class="hero-title">Kambula</h1>
+      <div class="hero-subtitle">
+        <span class="line"></span>
+        <h2>The Pride of Tulunadu</h2>
+        <span class="line"></span>
       </div>
-      <p class="section-intro">2026–27 ಕಂಬಳ ಋತುವಿನ (ನವೆಂಬರ್ 7, 2026 – ಮೇ 1, 2027) ವಾರಾಂತ್ಯದ ಜೋಡುಕರೆ ಕೂಟಗಳ ವೇಳಾಪಟ್ಟಿ ಇಲ್ಲಿ ನವೀಕರಿಸಲಾಗುತ್ತದೆ. ಅಧಿಕೃತ ಪ್ರಕಟಣೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ದಿನಾಂಕ ಮತ್ತು ಸ್ಥಳಗಳಲ್ಲಿ ಬದಲಾವಣೆಗಳಿರಬಹುದು.</p>
+      <p class="hero-tagline">“Tradition &bull; Strength &bull; Spirit”</p>
+      
+      <a href="#upcoming" class="scroll-down">
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
 
-      <div class="table-wrapper">
-        <table>
+    <!-- Upcoming Events Card -->
+    <section id="upcoming" class="events-card glass-box">
+      <div class="events-header">
+        <div class="events-title">
+          <i class="fa-regular fa-calendar-days gold-icon"></i>
+          <h3>Upcoming Events</h3>
+        </div>
+        <a href="#events" class="view-all-btn">
+          View All Events <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <p class="events-desc" data-kn="2026–27 ಸಾಲಿನ ಕಂಬಳ ಕೂಟಕ್ಕೆ (ನವೆಂಬರ್ 7, 2026 – ಮೇ 1, 2027) ತನುಮನದಿಂದ ಎಲ್ಲಾ ಆಸಕ್ತರಿಗೆ ಸ್ವಾಗತ." 
+         data-en="Heartfelt welcome to all enthusiasts for the 2026–27 Kambula season (November 7, 2026 – May 1, 2027).">
+        2026–27 ಸಾಲಿನ ಕಂಬಳ ಕೂಟಕ್ಕೆ (ನವೆಂಬರ್ 7, 2026 – ಮೇ 1, 2027) ತನುಮನದಿಂದ ಎಲ್ಲಾ ಆಸಕ್ತರಿಗೆ ಸ್ವಾಗತ.
+      </p>
+
+      <div class="table-responsive">
+        <table class="events-table">
           <thead>
             <tr>
-              <th>ದಿನಾಂಕ (Date)</th>
-              <th>ಕೂಟದ ಹೆಸರು (Event Name)</th>
-              <th>ಸ್ಥಳ (Venue)</th>
-              <th>ಸ್ಥಿತಿ (Status)</th>
+              <th><i class="fa-regular fa-calendar gold-icon"></i> ದಿನಾಂಕ (Date)</th>
+              <th><i class="fa-solid fa-trophy gold-icon"></i> ಇವೆಂಟ್ ಹೆಸರು (Event Name)</th>
+              <th><i class="fa-solid fa-location-dot gold-icon"></i> ಸ್ಥಳ (Venue)</th>
+              <th><i class="fa-solid fa-gear gold-icon"></i> ಸ್ಥಿತಿ (Status)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>ಶೀಘ್ರದಲ್ಲೇ ಪ್ರಕಟಿಸಲಾಗುವುದು</td>
-              <td>ಮುಂದಿನ ಜೋಡುಕರೆ ಕಂಬಳ ಕೂಟ</td>
-              <td>ಕರಾವಳಿ ಕರ್ನಾಟಕ</td>
-              <td>ನಿಗದಿತ / Scheduled</td>
+              <td>ನವೆಂಬರ್ 7, 2026</td>
+              <td>ಮಂದಾರ್ತಿ ಕಂಬಳದ ಜೋಡುಕರೆ ಓಟ</td>
+              <td>ಕರಾವಳಿ ಪ್ರದೇಶ</td>
+              <td><span class="status-pill">ನಿಗದಿತ / Scheduled</span></td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
+
+    <!-- 4 Feature Cards -->
+    <section class="features-grid">
+      <div class="feature-card glass-box">
+        <div class="feature-icon"><i class="fa-solid fa-trophy"></i></div>
+        <p>A Sport<br>of Tradition</p>
+      </div>
+      <div class="feature-card glass-box">
+        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <p>Symbol of<br>Strength</p>
+      </div>
+      <div class="feature-card glass-box">
+        <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+        <p>A Festival<br>of Unity</p>
+      </div>
+      <div class="feature-card glass-box">
+        <div class="feature-icon"><i class="fa-solid fa-sun"></i></div>
+        <p>Our Pride<br>Tulunadu</p>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p class="copyright"><a href="../index.html">← ಮುಖಪುಟಕ್ಕೆ ಮರಳಿ</a> · © 2026–27 ಕಂಬಳ ಮಾಹಿತಿ ತಾಣ</p>
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026–27 <span>Kambula</span>. All Rights Reserved</p>
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-solid fa-globe"></i></a>
     </div>
   </footer>
 
-  <script src="../js/script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
