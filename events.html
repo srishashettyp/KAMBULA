@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="kn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kambula - Events 2026–27</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="top">
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg.jpeg" alt="Kambula logo">
+      <span>Kambula</span>
+    </a>
+
+    <nav>
+      <a href="index.html" data-kn="ಮುಖಪುಟ" data-en="Home">ಮುಖಪುಟ</a>
+      <a href="about.html" data-kn="ನಮ್ಮ ಬಗ್ಗೆ" data-en="About">ನಮ್ಮ ಬಗ್ಗೆ</a>
+      <a href="history.html" data-kn="ಇತಿಹಾಸ" data-en="History">ಇತಿಹಾಸ</a>
+      <a class="active" href="events.html" data-kn="ಕೂಟಗಳು" data-en="Events">ಕೂಟಗಳು</a>
+      <a href="gallery.html" data-kn="ಗ್ಯಾಲರಿ" data-en="Gallery">ಗ್ಯಾಲರಿ</a>
+      <a href="contact.html" data-kn="ಸಂಪರ್ಕ" data-en="Contact">ಸಂಪರ್ಕ</a>
+    </nav>
+
+    <div class="tools">
+      <button id="langBtn" type="button" aria-label="Change language">English</button>
+      <button id="themeBtn" type="button" aria-label="Light or dark mode">☀</button>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="events-hero">
+    <img class="hero-bg" src="images/events-hero.jpg" alt="Kambala Events 2026-27">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 data-kn="ಕಂಬಳ ಕೂಟಗಳು 2026–27" data-en="Kambala Events 2026–27">ಕಂಬಳ ಕೂಟಗಳು 2026–27</h1>
+      <div class="hero-tagline-wrap">
+        <span class="line"></span>
+        <p class="hero-tagline" data-kn="ಮುಂಬರುವ ಕಂಬಳ ಋತುವಿನ ವಿವರಗಳು" data-en="Explore the Upcoming Kambala Season">ಮುಂಬರುವ ಕಂಬಳ ಋತುವಿನ ವಿವರಗಳು</p>
+        <span class="line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Strip -->
+  <section class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-icon">📅</span>
+      <div>
+        <strong>25+</strong>
+        <span data-kn="ಒಟ್ಟು ಕೂಟಗಳು" data-en="Total Events">ಒಟ್ಟು ಕೂಟಗಳು</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <span class="stat-icon">🏆</span>
+      <div>
+        <strong>15</strong>
+        <span data-kn="ಮುಂಬರುವ ಕೂಟಗಳು" data-en="Upcoming">ಮುಂಬರುವ ಕೂಟಗಳು</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <span class="stat-icon">✔</span>
+      <div>
+        <strong>10</strong>
+        <span data-kn="ಪೂರ್ಣಗೊಂಡ ಕೂಟಗಳು" data-en="Completed">ಪೂರ್ಣಗೊಂಡ ಕೂಟಗಳು</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter Bar -->
+  <main class="container">
+    <section class="filter-bar">
+      <input type="text" id="searchInput" placeholder="Search Event... / ಕೂಟ ಹುಡುಕಿ...">
+
+      <select id="districtFilter">
+        <option value="all" data-kn="ಎಲ್ಲಾ ಜಿಲ್ಲೆಗಳು" data-en="All Districts">ಎಲ್ಲಾ ಜಿಲ್ಲೆಗಳು</option>
+        <option value="udupi" data-kn="ಉಡುಪಿ" data-en="Udupi">ಉಡುಪಿ</option>
+        <option value="dk" data-kn="ದಕ್ಷಿಣ ಕನ್ನಡ" data-en="Dakshina Kannada">ದಕ್ಷಿಣ ಕನ್ನಡ</option>
+      </select>
+
+      <select id="statusFilter">
+        <option value="all" data-kn="ಎಲ್ಲಾ ಸ್ಥಿತಿ" data-en="All Status">ಎಲ್ಲಾ ಸ್ಥಿತಿ</option>
+        <option value="scheduled" data-kn="ನಿಗದಿಯಾಗಿದೆ" data-en="Scheduled">ನಿಗದಿಯಾಗಿದೆ</option>
+        <option value="upcoming" data-kn="ಮುಂಬರುವ" data-en="Upcoming">ಮುಂಬರುವ</option>
+        <option value="completed" data-kn="ಪೂರ್ಣಗೊಂಡಿದೆ" data-en="Completed">ಪೂರ್ಣಗೊಂಡಿದೆ</option>
+      </select>
+
+      <button type="button" id="filterBtn" class="search-btn" data-kn="ಹುಡುಕಿ" data-en="Search">ಹುಡುಕಿ</button>
+    </section>
+
+    <!-- Event Cards Grid -->
+    <section class="events-grid" id="eventsGrid">
+
+      <!-- Event 1: Hokkadygoli -->
+      <article class="event-card" data-name="ಹೊಕ್ಕಾಡಿಗೋಳಿ " data-district="udupi" data-status="scheduled">
+        <img src="images/event-Hokkadygoli.jpg" alt="Hokkadygoli Kambala">
+        <div class="event-body">
+          <h3 data-kn="ಮಂದಾರ್ತಿ ಕಂಬಳ" data-en="Hokkadygoli Kambala">ಮಂದಾರ್ತಿ ಕಂಬಳ</h3>
+          <p class="meta">📅 <strong data-kn="ದಿನಾಂಕ:" data-en="Date:">ದಿನಾಂಕ:</strong> <span data-kn="ಪ್ರಕಟಿಸಲಾಗುವುದು" data-en="To be announced">ಪ್ರಕಟಿಸಲಾಗುವುದು</span></p>
+          <p class="meta">📍 <strong data-kn="ಸ್ಥಳ:" data-en="Venue:">ಸ್ಥಳ:</strong> <span data-kn="ಮಂದಾರ್ತಿ" data-en="Hokkadygoli">ಮಂದಾರ್ತಿ</span></p>
+          <div class="card-footer">
+            <span class="status-pill scheduled" data-kn="ನಿಗದಿಯಾಗಿದೆ" data-en="Scheduled">ನಿಗದಿಯಾಗಿದೆ</span>
+            <a class="View-btn" href="Hokkadygoli winners.html" data-kn="ವಿಜೇತರ ಪಟ್ಟಿ →" data-en="View Details →">ವಿಜೇತರ ಪಟ್ಟಿ →</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026–27 Kambula</p>
+    <p class="social">
+      <a href="#">YouTube</a>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+    </p>
+  </footer>
+
+  <script>
+    var langBtn = document.getElementById('langBtn');
+    var themeBtn = document.getElementById('themeBtn');
+
+    function setLang(l) {
+      document.documentElement.lang = l;
+      document.querySelectorAll('[data-kn]').forEach(function (el) {
+        el.textContent = el.getAttribute('data-' + l);
+      });
+      langBtn.textContent = (l === 'kn') ? 'English' : 'ಕನ್ನಡ';
+      try { localStorage.setItem('lang', l); } catch (e) {}
+    }
+
+    function setTheme(t) {
+      document.body.classList.toggle('light', t === 'light');
+      themeBtn.textContent = (t === 'light') ? '☾' : '☀';
+      try { localStorage.setItem('theme', t); } catch (e) {}
+    }
+
+    langBtn.addEventListener('click', function () {
+      setLang(document.documentElement.lang === 'kn' ? 'en' : 'kn');
+    });
+
+    themeBtn.addEventListener('click', function () {
+      setTheme(document.body.classList.contains('light') ? 'dark' : 'light');
+    });
+
+    // Event Filtering
+    function filterEvents() {
+      var query = document.getElementById('searchInput').value.toLowerCase().trim();
+      var district = document.getElementById('districtFilter').value;
+      var status = document.getElementById('statusFilter').value;
+
+      document.querySelectorAll('.event-card').forEach(function (card) {
+        var nameMatch = card.getAttribute('data-name').toLowerCase().includes(query);
+        var distMatch = (district === 'all') || (card.getAttribute('data-district') === district);
+        var statMatch = (status === 'all') || (card.getAttribute('data-status') === status);
+        card.style.display = (nameMatch && distMatch && statMatch) ? '' : 'none';
+      });
+    }
+
+    document.getElementById('filterBtn').addEventListener('click', filterEvents);
+    document.getElementById('searchInput').addEventListener('input', filterEvents);
+    document.getElementById('districtFilter').addEventListener('change', filterEvents);
+    document.getElementById('statusFilter').addEventListener('change', filterEvents);
+
+    var savedLang = 'kn', savedTheme = 'dark';
+    try {
+      savedLang = localStorage.getItem('lang') || 'kn';
+      savedTheme = localStorage.getItem('theme') || 'dark';
+    } catch (e) {}
+    setLang(savedLang);
+    setTheme(savedTheme);
+  </script>
+
+</body>
+</html>
