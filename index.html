@@ -9,60 +9,59 @@
 </head>
 <body>
 
-  <!-- Top bar -->
   <header class="top">
     <a class="brand" href="index.html">
       <img src="images/logo.jpg.jpeg" alt="Kambula logo">
+
       <span>Kambula</span>
     </a>
     <nav>
-      <a class="active" href="index.html">ಮುಖಪುಟ</a>
-      <a href="#">ನಮ್ಮ ಬಗ್ಗೆ</a>
-      <a href="#">ಇತಿಹಾಸ</a>
-      <a href="#">ಕೂಟಗಳು</a>
-      <a href="#">ಗ್ಯಾಲರಿ</a>
-      <a href="#">ಸಂಪರ್ಕ</a>
+      <a class="active" href="index.html" data-kn="ಮುಖಪುಟ" data-en="Home">ಮುಖಪುಟ</a>
+      <a  href="history.html" data-kn="ಇತಿಹಾಸ" data-en="History">ಇತಿಹಾಸ</a>
+      <a href="#" data-kn="ಕೂಟಗಳು" data-en="Events">ಕೂಟಗಳು</a>
+      <a href="#" data-kn="ಗ್ಯಾಲರಿ" data-en="Gallery">ಗ್ಯಾಲರಿ</a>
+      <a href="#" data-kn="ಸಂಪರ್ಕ" data-en="Contact">ಸಂಪರ್ಕ</a>
     </nav>
+    <div class="tools">
+      <button id="langBtn" type="button" aria-label="Change language">English</button>
+      <button id="themeBtn" type="button" aria-label="Light or dark mode">☀</button>
+    </div>
   </header>
 
-  <!-- Hero: delete the three text lines if your image already has them -->
   <section class="hero">
     <h1>Kambula</h1>
-    <p class="tag">ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ</p>
-    <p class="words">ಸಂಪ್ರದಾಯ • ಶಕ್ತಿ • ಉತ್ಸಾಹ</p>
+    <p class="tag" data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ" data-en="The Pride of Tulunadu">ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ</p>
+    <p class="words" data-kn="ಸಂಪ್ರದಾಯ • ಶಕ್ತಿ • ಉತ್ಸಾಹ" data-en="Tradition • Strength • Spirit">ಸಂಪ್ರದಾಯ • ಶಕ್ತಿ • ಉತ್ಸಾಹ</p>
   </section>
 
-  <!-- Upcoming events -->
   <section class="events">
-    <h2>ಮುಂಬರುವ ಕೂಟಗಳು</h2>
-    <p>2026–27 ಋತು: ನವೆಂಬರ್ 7, 2026 ರಿಂದ ಮೇ 1, 2027</p>
+    <h2 data-kn="ಮುಂಬರುವ ಕೂಟಗಳು" data-en="Upcoming Events">ಮುಂಬರುವ ಕೂಟಗಳು</h2>
+    <p data-kn="2026–27 ಋತು: ನವೆಂಬರ್ 7, 2026 ರಿಂದ ಮೇ 1, 2027" data-en="2026–27 season: 7 November 2026 to 1 May 2027">2026–27 ಋತು: ನವೆಂಬರ್ 7, 2026 ರಿಂದ ಮೇ 1, 2027</p>
     <div class="scroll">
       <table>
         <tr>
-          <th>ದಿನಾಂಕ</th>
-          <th>ಕೂಟದ ಹೆಸರು</th>
-          <th>ಸ್ಥಳ</th>
-          <th>ಸ್ಥಿತಿ</th>
+          <th data-kn="ದಿನಾಂಕ" data-en="Date">ದಿನಾಂಕ</th>
+          <th data-kn="ಕೂಟದ ಹೆಸರು" data-en="Event name">ಕೂಟದ ಹೆಸರು</th>
+          <th data-kn="ಸ್ಥಳ" data-en="Venue">ಸ್ಥಳ</th>
+          <th data-kn="ಸ್ಥಿತಿ" data-en="Status">ಸ್ಥಿತಿ</th>
         </tr>
         <tr>
-          <td>[ದಿನಾಂಕ]</td>
-          <td>[ಕೂಟದ ಹೆಸರು]</td>
-          <td>[ಸ್ಥಳ]</td>
-          <td><span class="pill">ನಿಗದಿತ</span></td>
+          <td data-kn="[ದಿನಾಂಕ]" data-en="[Date]">[ದಿನಾಂಕ]</td>
+          <td data-kn="[ಕೂಟದ ಹೆಸರು]" data-en="[Event name]">[ಕೂಟದ ಹೆಸರು]</td>
+          <td data-kn="[ಸ್ಥಳ]" data-en="[Venue]">[ಸ್ಥಳ]</td>
+          <td><span class="pill" data-kn="ನಿಗದಿತ" data-en="Scheduled">ನಿಗದಿತ</span></td>
         </tr>
       </table>
     </div>
   </section>
 
-  <!-- Four boxes -->
   <section class="boxes">
-    <div>ಸಂಪ್ರದಾಯದ ಕ್ರೀಡೆ</div>
-    <div>ಶಕ್ತಿಯ ಸಂಕೇತ</div>
-    <div>ಏಕತೆಯ ಹಬ್ಬ</div>
-    <div>ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ</div>
+    <div data-kn="ಸಂಪ್ರದಾಯದ ಕ್ರೀಡೆ" data-en="A Sport of Tradition">ಸಂಪ್ರದಾಯದ ಕ್ರೀಡೆ</div>
+    <div data-kn="ಶಕ್ತಿಯ ಸಂಕೇತ" data-en="Symbol of Strength">ಶಕ್ತಿಯ ಸಂಕೇತ</div>
+    <div data-kn="ಏಕತೆಯ ಹಬ್ಬ" data-en="A Festival of Unity">ಏಕತೆಯ ಹಬ್ಬ</div>
+    <div data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ" data-en="Our Pride, Tulunadu">ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ</div>
   </section>
 
-  <!-- Footer -->
   <footer>
     <p>© 2026–27 Kambula</p>
     <p class="social">
@@ -71,6 +70,41 @@
       <a href="#">Facebook</a>
     </p>
   </footer>
+
+  <script>
+    var langBtn = document.getElementById('langBtn');
+    var themeBtn = document.getElementById('themeBtn');
+
+    function setLang(l) {
+      document.documentElement.lang = l;
+      document.querySelectorAll('[data-kn]').forEach(function (el) {
+        el.textContent = el.getAttribute('data-' + l);
+      });
+      langBtn.textContent = (l === 'kn') ? 'English' : 'ಕನ್ನಡ';
+      try { localStorage.setItem('lang', l); } catch (e) {}
+    }
+
+    function setTheme(t) {
+      document.body.classList.toggle('light', t === 'light');
+      themeBtn.textContent = (t === 'light') ? '☾' : '☀';
+      try { localStorage.setItem('theme', t); } catch (e) {}
+    }
+
+    langBtn.addEventListener('click', function () {
+      setLang(document.documentElement.lang === 'kn' ? 'en' : 'kn');
+    });
+    themeBtn.addEventListener('click', function () {
+      setTheme(document.body.classList.contains('light') ? 'dark' : 'light');
+    });
+
+    var savedLang = 'kn', savedTheme = 'dark';
+    try {
+      savedLang = localStorage.getItem('lang') || 'kn';
+      savedTheme = localStorage.getItem('theme') || 'dark';
+    } catch (e) {}
+    setLang(savedLang);
+    setTheme(savedTheme);
+  </script>
 
 </body>
 </html>
