@@ -1,110 +1,392 @@
-<!doctype html>
-<html lang="kn">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kambula</title>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;700&family=Kaushan+Script&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kambula | The Pride of Tulunadu</title>
+
+    <meta name="description" content="Explore Kambala history, events, rankings, legendary buffaloes, photographs and videos.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+Kannada:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-  <header class="top">
-    <a class="brand" href="index.html">
-      <img src="images/logo.jpg.jpeg" alt="Kambula logo">
+    <!-- HEADER -->
+    <header class="header">
 
-      <span>Kambula</span>
-    </a>
-    <nav>
-      <a class="active" href="index.html" data-kn="ಮುಖಪುಟ" data-en="Home">ಮುಖಪುಟ</a>
-      <a  href="history.html" data-kn="ಇತಿಹಾಸ" data-en="History">ಇತಿಹಾಸ</a>
-      <a href="events.html" data-kn="ಕೂಟಗಳು" data-en="Events">ಕೂಟಗಳು</a>
-      <a href="#" data-kn="ಗ್ಯಾಲರಿ" data-en="Gallery">ಗ್ಯಾಲರಿ</a>
-      <a href="#" data-kn="ಸಂಪರ್ಕ" data-en="Contact">ಸಂಪರ್ಕ</a>
-    </nav>
-    <div class="tools">
-      <button id="langBtn" type="button" aria-label="Change language">English</button>
-      <button id="themeBtn" type="button" aria-label="Light or dark mode">☀</button>
-    </div>
-  </header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpg.jpeg" alt="Kambula Logo">
 
-  <section class="hero">
-    <h1>Kambula</h1>
-    <p class="tag" data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ" data-en="The Pride of Tulunadu">ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ</p>
-    <p class="words" data-kn="ಸಂಪ್ರದಾಯ • ಶಕ್ತಿ • ಉತ್ಸಾಹ" data-en="Tradition • Strength • Spirit">ಸಂಪ್ರದಾಯ • ಶಕ್ತಿ • ಉತ್ಸಾಹ</p>
-  </section>
+            <div class="logo-text">
+                <h2>ಕಂಬಳ</h2>
+                <span>KAMBULA</span>
+            </div>
+        </a>
 
-  <section class="events">
-    <h2 data-kn="ಮುಂಬರುವ ಕೂಟಗಳು" data-en="Upcoming Events">ಮುಂಬರುವ ಕೂಟಗಳು</h2>
-    <p data-kn="2026–27 ಋತು: ನವೆಂಬರ್ 7, 2026 ರಿಂದ ಮೇ 1, 2027" data-en="2026–27 season: 7 November 2026 to 1 May 2027">2026–27 ಋತು: ನವೆಂಬರ್ 7, 2026 ರಿಂದ ಮೇ 1, 2027</p>
-    <div class="scroll">
-      <table>
-        <tr>
-          <th data-kn="ದಿನಾಂಕ" data-en="Date">ದಿನಾಂಕ</th>
-          <th data-kn="ಕೂಟದ ಹೆಸರು" data-en="Event name">ಕೂಟದ ಹೆಸರು</th>
-          <th data-kn="ಸ್ಥಳ" data-en="Venue">ಸ್ಥಳ</th>
-          <th data-kn="ಸ್ಥಿತಿ" data-en="Status">ಸ್ಥಿತಿ</th>
-        </tr>
-        <tr>
-          <td data-kn="[ದಿನಾಂಕ]" data-en="[Date]">[ದಿನಾಂಕ]</td>
-          <td data-kn="[ಕೂಟದ ಹೆಸರು]" data-en="[Event name]">[ಕೂಟದ ಹೆಸರು]</td>
-          <td data-kn="[ಸ್ಥಳ]" data-en="[Venue]">[ಸ್ಥಳ]</td>
-          <td><span class="pill" data-kn="ನಿಗದಿತ" data-en="Scheduled">ನಿಗದಿತ</span></td>
-        </tr>
-      </table>
-    </div>
-  </section>
+        <!-- NAVIGATION -->
+        <nav class="navbar" id="navbar">
 
-  <section class="boxes">
-    <div data-kn="ಸಂಪ್ರದಾಯದ ಕ್ರೀಡೆ" data-en="A Sport of Tradition">ಸಂಪ್ರದಾಯದ ಕ್ರೀಡೆ</div>
-    <div data-kn="ಶಕ್ತಿಯ ಸಂಕೇತ" data-en="Symbol of Strength">ಶಕ್ತಿಯ ಸಂಕೇತ</div>
-    <div data-kn="ಏಕತೆಯ ಹಬ್ಬ" data-en="A Festival of Unity">ಏಕತೆಯ ಹಬ್ಬ</div>
-    <div data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ" data-en="Our Pride, Tulunadu">ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ</div>
-  </section>
+            <a href="index.html" class="active"
+               data-en="⌂ Home" data-kn="⌂ ಮುಖಪುಟ">⌂ Home</a>
 
-  <footer>
-    <p>© 2026–27 Kambula</p>
-    <p class="social">
-      <a href="#">YouTube</a>
-      <a href="#">Instagram</a>
-      <a href="#">Facebook</a>
-    </p>
-  </footer>
+            <a href="history.html"
+               data-en="▤ History" data-kn="▤ ಇತಿಹಾಸ">▤ History</a>
 
-  <script>
-    var langBtn = document.getElementById('langBtn');
-    var themeBtn = document.getElementById('themeBtn');
+            <a href="events.html"
+               data-en="▦ Events" data-kn="▦ ಕೂಟಗಳು">▦ Events</a>
 
-    function setLang(l) {
-      document.documentElement.lang = l;
-      document.querySelectorAll('[data-kn]').forEach(function (el) {
-        el.textContent = el.getAttribute('data-' + l);
-      });
-      langBtn.textContent = (l === 'kn') ? 'English' : 'ಕನ್ನಡ';
-      try { localStorage.setItem('lang', l); } catch (e) {}
-    }
+            <a href="rankings.html"
+               data-en="🏆 Rankings" data-kn="🏆 ಶ್ರೇಯಾಂಕಗಳು">🏆 Rankings</a>
 
-    function setTheme(t) {
-      document.body.classList.toggle('light', t === 'light');
-      themeBtn.textContent = (t === 'light') ? '☾' : '☀';
-      try { localStorage.setItem('theme', t); } catch (e) {}
-    }
+            <a href="gallery.html"
+               data-en="▧ Gallery" data-kn="▧ ಚಿತ್ರಸಂಪುಟ">▧ Gallery</a>
 
-    langBtn.addEventListener('click', function () {
-      setLang(document.documentElement.lang === 'kn' ? 'en' : 'kn');
-    });
-    themeBtn.addEventListener('click', function () {
-      setTheme(document.body.classList.contains('light') ? 'dark' : 'light');
-    });
+            <a href="legends.html"
+               data-en="★ Legends" data-kn="★ ದಂತಕಥೆಗಳು">★ Legends</a>
 
-    var savedLang = 'kn', savedTheme = 'dark';
-    try {
-      savedLang = localStorage.getItem('lang') || 'kn';
-      savedTheme = localStorage.getItem('theme') || 'dark';
-    } catch (e) {}
-    setLang(savedLang);
-    setTheme(savedTheme);
-  </script>
+            <a href="about.html"
+               data-en="About" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</a>
+
+            <a href="contact.html"
+               data-en="Contact" data-kn="ಸಂಪರ್ಕ">Contact</a>
+
+        </nav>
+
+        <!-- HEADER RIGHT -->
+        <div class="header-right">
+
+            <p data-en="Our Tradition... Our Pride..."
+               data-kn="ನಮ್ಮ ಪರಂಪರೆ... ನಮ್ಮ ಹೆಮ್ಮೆ...">
+                Our Tradition...<br>Our Pride...
+            </p>
+
+            <div class="header-controls">
+
+                <button id="langBtn" class="control-btn"
+                        type="button" aria-label="Change language">
+                    ಕನ್ನಡ
+                </button>
+
+                <button id="themeBtn" class="control-btn"
+                        type="button" aria-label="Switch to light mode">
+                    ☀
+                </button>
+
+                <button class="menu-btn" id="menuBtn"
+                        type="button" aria-label="Open menu"
+                        aria-expanded="false">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle"
+                   data-en="The Pride of Tulu Nadu"
+                   data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ">
+                    The Pride of Tulu Nadu
+                </p>
+
+                <h1 data-en="Kambala" data-kn="ಕಂಬಳ">
+                    Kambala
+                </h1>
+
+                <p class="hero-description"
+                   data-en="A timeless tradition of strength, speed and culture..."
+                   data-kn="ಶಕ್ತಿ, ವೇಗ ಮತ್ತು ಸಂಸ್ಕೃತಿಯ ಕಾಲಾತೀತ ಪರಂಪರೆ...">
+                    A timeless tradition of strength,
+                    speed and culture...
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="events.html" class="btn btn-primary"
+                       data-en="▦ View Events →"
+                       data-kn="▦ ಕೂಟಗಳನ್ನು ವೀಕ್ಷಿಸಿ →">
+                        ▦ View Events →
+                    </a>
+
+                    <a href="gallery.html" class="btn btn-outline"
+                       data-en="▧ Explore Gallery"
+                       data-kn="▧ ಚಿತ್ರಸಂಪುಟ ವೀಕ್ಷಿಸಿ">
+                        ▧ Explore Gallery
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- UPCOMING EVENTS CARD -->
+            <div class="next-events">
+
+                <h2 data-en="▦ Next Events"
+                    data-kn="▦ ಮುಂಬರುವ ಕಂಬಳ ಕೂಟಗಳು">
+                    ▦ Next Events
+                </h2>
+
+                <div class="event-preview">
+
+                    <div class="event-item">
+
+                        <p class="event-date"
+                           data-en="Upcoming Event"
+                           data-kn="ಮುಂಬರುವ ಕೂಟ">
+                            Upcoming Event
+                        </p>
+
+                        <h3>Event Name</h3>
+                        <p>Venue</p>
+
+                    </div>
+
+                    <div class="event-divider"></div>
+
+                    <div class="event-item">
+
+                        <p class="event-date"
+                           data-en="Upcoming Event"
+                           data-kn="ಮುಂಬರುವ ಕೂಟ">
+                            Upcoming Event
+                        </p>
+
+                        <h3>Event Name</h3>
+                        <p>Venue</p>
+
+                    </div>
+
+                </div>
+
+                <a href="events.html" class="all-events"
+                   data-en="View All Events →"
+                   data-kn="ಎಲ್ಲಾ ಕೂಟಗಳನ್ನು ವೀಕ್ಷಿಸಿ →">
+                    View All Events →
+                </a>
+
+            </div>
+
+
+            <!-- SCROLL INDICATOR -->
+            <a href="#heritage" class="scroll-down"
+               aria-label="Scroll down">
+                <span>↓</span>
+            </a>
+
+        </section>
+
+
+        <!-- HERITAGE FEATURES -->
+        <section class="heritage" id="heritage">
+
+            <div class="heritage-card">
+
+                <div class="feature-icon">♉</div>
+
+                <h3 data-en="Our Heritage"
+                    data-kn="ನಮ್ಮ ಪರಂಪರೆ">
+                    Our Heritage
+                </h3>
+
+                <p data-en="A tradition rooted in Tulu culture"
+                   data-kn="ತುಳು ಸಂಸ್ಕೃತಿಯಲ್ಲಿ ಬೇರೂರಿದ ಪರಂಪರೆ">
+                    A tradition rooted in Tulu culture
+                </p>
+
+            </div>
+
+
+            <div class="heritage-card">
+
+                <div class="feature-icon">🏆</div>
+
+                <h3 data-en="Thrilling Races"
+                    data-kn="ರೋಚಕ ಕಂಬಳ ಓಟಗಳು">
+                    Thrilling Races
+                </h3>
+
+                <p data-en="A spectacular sport of unmatched energy"
+                   data-kn="ಅಪ್ರತಿಮ ಉತ್ಸಾಹದ ಅದ್ಭುತ ಕ್ರೀಡೆ">
+                    A spectacular sport of unmatched energy
+                </p>
+
+            </div>
+
+
+            <div class="heritage-card">
+
+                <div class="feature-icon">♟</div>
+
+                <h3 data-en="Community Spirit"
+                    data-kn="ಸಮುದಾಯದ ಒಗ್ಗಟ್ಟು">
+                    Community Spirit
+                </h3>
+
+                <p data-en="Uniting people for our beloved Kambala"
+                   data-kn="ಕಂಬಳಕ್ಕಾಗಿ ಜನರನ್ನು ಒಗ್ಗೂಡಿಸುವ ಒಗ್ಗಟ್ಟು">
+                    Uniting people for our beloved Kambala
+                </p>
+
+            </div>
+
+
+            <div class="heritage-card">
+
+                <div class="feature-icon">🌴</div>
+
+                <h3 data-en="Tulu Nadu Pride"
+                    data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ">
+                    Tulu Nadu Pride
+                </h3>
+
+                <p data-en="Our land, our identity"
+                   data-kn="ನಮ್ಮ ನಾಡು, ನಮ್ಮ ಗುರುತು">
+                    Our land, our identity
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LATEST UPDATES -->
+        <section class="latest-updates">
+
+            <div class="section-heading">
+
+                <p data-en="STAY CONNECTED"
+                   data-kn="ನಮ್ಮೊಂದಿಗೆ ಸಂಪರ್ಕದಲ್ಲಿರಿ">
+                    STAY CONNECTED
+                </p>
+
+                <h2 data-en="Latest Kambala Updates"
+                    data-kn="ಕಂಬಳದ ಇತ್ತೀಚಿನ ಮಾಹಿತಿ">
+                    Latest Kambala Updates
+                </h2>
+
+            </div>
+
+            <p data-en="Discover upcoming events, race results, photographs and important announcements."
+               data-kn="ಮುಂಬರುವ ಕೂಟಗಳು, ಓಟದ ಫಲಿತಾಂಶಗಳು, ಛಾಯಾಚಿತ್ರಗಳು ಮತ್ತು ಪ್ರಮುಖ ಪ್ರಕಟಣೆಗಳನ್ನು ತಿಳಿಯಿರಿ.">
+                Discover upcoming events, race results,
+                photographs and important announcements.
+            </p>
+
+            <a href="events.html" class="btn btn-primary"
+               data-en="Explore Updates →"
+               data-kn="ಮಾಹಿತಿಗಳನ್ನು ವೀಕ್ಷಿಸಿ →">
+                Explore Updates →
+            </a>
+
+        </section>
+
+
+        <!-- LEGENDS PREVIEW -->
+        <section class="legends-preview">
+
+            <div class="section-heading">
+
+                <p data-en="HONOURING THE GREATS"
+                   data-kn="ಸಾಧಕರಿಗೆ ಗೌರವ">
+                    HONOURING THE GREATS
+                </p>
+
+                <h2 data-en="Legends of Kambala"
+                    data-kn="ಕಂಬಳದ ದಂತಕಥೆಗಳು">
+                    Legends of Kambala
+                </h2>
+
+            </div>
+
+            <p data-en="Celebrating legendary buffaloes, their owners, jockeys and remarkable achievements."
+               data-kn="ಪ್ರಸಿದ್ಧ ಕೋಣಗಳು, ಅವುಗಳ ಮಾಲೀಕರು, ಓಟಗಾರರು ಮತ್ತು ಅವರ ಅದ್ಭುತ ಸಾಧನೆಗಳನ್ನು ಗೌರವಿಸುವುದು.">
+                Celebrating legendary buffaloes, their owners,
+                jockeys and remarkable achievements.
+            </p>
+
+            <a href="legends.html" class="btn btn-outline"
+               data-en="Explore Legends →"
+               data-kn="ದಂತಕಥೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ →">
+                Explore Legends →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-brand">
+
+            <img src="images/logo.jpg.jpeg" alt="Kambula Logo">
+
+            <h2>KAMBULA</h2>
+
+            <p data-en="The Pride of Tulu Nadu"
+               data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ">
+                The Pride of Tulu Nadu
+            </p>
+
+        </div>
+
+
+        <!-- FOOTER LINKS -->
+        <div class="footer-links">
+
+            <a href="history.html"
+               data-en="History" data-kn="ಇತಿಹಾಸ">History</a>
+
+            <a href="events.html"
+               data-en="Events" data-kn="ಕೂಟಗಳು">Events</a>
+
+            <a href="rankings.html"
+               data-en="Rankings" data-kn="ಶ್ರೇಯಾಂಕಗಳು">Rankings</a>
+
+            <a href="gallery.html"
+               data-en="Gallery" data-kn="ಚಿತ್ರಸಂಪುಟ">Gallery</a>
+
+            <a href="legends.html"
+               data-en="Legends" data-kn="ದಂತಕಥೆಗಳು">Legends</a>
+
+            <a href="contact.html"
+               data-en="Contact" data-kn="ಸಂಪರ್ಕ">Contact</a>
+
+        </div>
+
+
+        <p class="copyright"
+           data-en="© 2026–27 Kambula. Celebrating the tradition of Kambala."
+           data-kn="© 2026–27 ಕಂಬಳ. ಕಂಬಳದ ಪರಂಪರೆಯನ್ನು ಸಂಭ್ರಮಿಸೋಣ.">
+            © 2026–27 Kambula. Celebrating the tradition of Kambala.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
 
 </body>
 </html>
