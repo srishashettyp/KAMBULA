@@ -41,28 +41,33 @@
 .logo {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 15px;
     flex-shrink: 0;
 }
 
 .logo img {
-    width: 115px;
-    height: 115px;
+    width: 110px;
+    height: 90px;
     object-fit: contain;
 }
 
 .logo-text {
     border-left: 2px solid var(--gold);
-    padding-left: 20px;
+    padding-left: 15px;
 }
 
 .logo-text h2 {
-    margin: 0 0 15px;
+    color: var(--gold);
+    font-size: 30px;
+    font-family: 'Noto Sans Kannada', sans-serif;
 }
 
 .logo-text span {
-    display: block;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 2px;
 }
+
 
 /* Navigation */
 
@@ -90,15 +95,14 @@
 
 .history-hero {
     min-height: 450px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 90px 20px;
 
-    background:
-        linear-gradient(rgba(22,13,8,.78), rgba(22,13,8,.88)),
-        url("../images/event-hero.jpeg") center/cover no-repeat;
+    background-image:
+        linear-gradient(rgba(22,13,8,.65), rgba(22,13,8,.78)),
+        url("file:///F:/Srisha/KAMBULA/images/event-hero.jpeg");
+
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
 }
 
 .history-hero-content {
@@ -109,7 +113,7 @@
 
 .history-hero .section-label {
     color: var(--gold);
-    font-size: 13px;
+    font-size: 25px;
     letter-spacing: 2px;
     font-weight: 600;
 }
@@ -123,7 +127,7 @@
 
 .history-hero p {
     color: var(--cream);
-    font-size: 16px;
+    font-size: 25px;
     line-height: 1.9;
     max-width: 720px;
     margin: auto;
@@ -136,12 +140,7 @@
     font-weight: 500;
 }
 
-.hero-divider {
-    width: 85px;
-    height: 2px;
-    background: var(--gold);
-    margin: 22px auto;
-}
+
 
 
 /* ================= COMMON SECTIONS ================= */
