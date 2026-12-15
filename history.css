@@ -1,0 +1,575 @@
+
+/* =====================================================
+   KAMBULA WEBSITE - HISTORY PAGE
+   Same typography and theme as main style.css
+   ===================================================== */
+
+
+/* ================= HISTORY HERO ================= */
+
+/* ================= HEADER ================= */
+
+.header {
+    width: 100%;
+    min-height: 110px;
+    padding: 10px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background: rgba(19, 11, 6, 0.96);
+    border-bottom: 1px solid var(--border-gold);
+
+    position: relative;
+    z-index: 100;
+}
+
+/* ================= HEADER ALIGNMENT ================= */
+
+.header {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 4%;
+    gap: 20px;
+}
+
+/* Logo and brand */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+}
+
+.logo-text {
+    border-left: 2px solid var(--gold);
+    padding-left: 20px;
+}
+
+.logo-text h2 {
+    margin: 0 0 15px;
+}
+
+.logo-text span {
+    display: block;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Right side controls */
+
+.header-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-shrink: 0;
+}
+
+.header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.history-hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 90px 20px;
+
+    background:
+        linear-gradient(rgba(22,13,8,.78), rgba(22,13,8,.88)),
+        url("../images/event-hero.jpeg") center/cover no-repeat;
+}
+
+.history-hero-content {
+    max-width: 850px;
+    margin: auto;
+    animation: historyFadeUp 0.9s ease;
+}
+
+.history-hero .section-label {
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.history-hero h1 {
+    color: var(--gold);
+    font-size: clamp(35px, 4.5vw, 60px);
+    margin: 18px 0;
+    font-weight: 700;
+}
+
+.history-hero p {
+    color: var(--cream);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 720px;
+    margin: auto;
+}
+
+.history-hero h3 {
+    color: var(--gold-light);
+    font-size: 18px;
+    margin-top: 18px;
+    font-weight: 500;
+}
+
+.hero-divider {
+    width: 85px;
+    height: 2px;
+    background: var(--gold);
+    margin: 22px auto;
+}
+
+
+/* ================= COMMON SECTIONS ================= */
+
+.history-section,
+.timeline-section,
+.culture-section {
+    padding: 75px 7%;
+    background: var(--bg-dark);
+}
+
+.history-alt,
+.timeline-section {
+    background: var(--bg-brown);
+}
+
+.history-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* ================= SECTION LABEL ================= */
+
+.section-label {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+
+/* ================= HEADING DECORATION ================= */
+
+.history-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.history-heading h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: var(--gold);
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.history-heading h2::before,
+.history-heading h2::after {
+    content: "";
+    height: 2px;
+    background: var(--gold);
+    flex: 1;
+    max-width: 90px;
+}
+
+.history-heading p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ================= IMAGE + CONTENT ================= */
+
+.history-row {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.history-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.history-image,
+.history-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.history-image {
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid var(--border-gold);
+    box-shadow: 0 12px 30px rgba(0,0,0,.3);
+}
+
+.history-image img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.history-image:hover img {
+    transform: scale(1.05);
+}
+
+.history-content h2 {
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.history-content p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* ================= HISTORY TEXT BLOCK ================= */
+
+.history-text-block {
+    max-width: 950px;
+    margin: auto;
+    padding: 30px;
+    background: var(--bg-card);
+    border-left: 3px solid var(--gold);
+    border-radius: 8px;
+}
+
+.history-text-block p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.history-text-block p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ================= TIMELINE ================= */
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 125px;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background: var(--gold);
+    opacity: .65;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 125px 1fr;
+    gap: 35px;
+    position: relative;
+    padding-bottom: 35px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-year {
+    color: var(--gold);
+    font-size: 15px;
+    font-weight: 700;
+    text-align: right;
+    padding-right: 20px;
+    position: relative;
+}
+
+.timeline-year::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    top: 3px;
+    width: 13px;
+    height: 13px;
+    background: var(--gold);
+    border: 3px solid var(--bg-brown);
+    border-radius: 50%;
+}
+
+.timeline-content {
+    background: var(--bg-card);
+    padding: 22px;
+    border: 1px solid var(--border-gold);
+    border-radius: 8px;
+    transition: .3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(5px);
+    border-color: var(--gold);
+}
+
+.timeline-content h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ================= CULTURAL SIGNIFICANCE ================= */
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.culture-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: 10px;
+    padding: 28px 22px;
+    text-align: center;
+    transition: .3s ease;
+}
+
+.culture-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.culture-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.culture-card h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.culture-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ================= KAMBALA TODAY ================= */
+
+.today-section {
+    padding: 75px 7%;
+    background: var(--bg-brown);
+}
+
+
+/* ================= ANIMATION ================= */
+
+@keyframes historyFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+
+    .history-section,
+    .timeline-section,
+    .culture-section,
+    .today-section {
+        padding: 60px 5%;
+    }
+
+    .history-row {
+        gap: 28px;
+    }
+
+    .history-image img {
+        height: 300px;
+    }
+
+    .culture-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 650px) {
+
+    .history-hero {
+        min-height: 370px;
+        padding: 70px 20px;
+    }
+
+    .history-hero h1 {
+        font-size: 35px;
+    }
+
+    .history-hero p {
+        font-size: 14px;
+    }
+
+    .history-section,
+    .timeline-section,
+    .culture-section,
+    .today-section {
+        padding: 50px 20px;
+    }
+
+    .history-row,
+    .history-row.reverse {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .history-image,
+    .history-content {
+        width: 100%;
+    }
+
+    .history-image img {
+        height: 250px;
+    }
+
+    .history-content h2 {
+        font-size: 22px;
+    }
+
+    .history-content p,
+    .history-text-block p {
+        font-size: 14px;
+    }
+
+    .history-heading h2 {
+        font-size: 24px;
+        gap: 8px;
+    }
+
+    .history-heading h2::before,
+    .history-heading h2::after {
+        max-width: 35px;
+    }
+
+    .history-text-block {
+        padding: 22px;
+    }
+
+    .culture-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline::before {
+        left: 10px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-left: 32px;
+    }
+
+    .timeline-year {
+        text-align: left;
+        padding: 0;
+    }
+
+    .timeline-year::after {
+        left: -28px;
+        right: auto;
+    }
+
+    .timeline-content {
+        padding: 18px;
+    }
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+
+    .history-hero h1 {
+        font-size: 30px;
+    }
+
+    .history-content h2 {
+        font-size: 20px;
+    }
+
+    .history-image img {
+        height: 220px;
+    }
+}
+
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .history-hero-content,
+    .history-image img {
+        animation: none;
+        transition: none;
+    }
+}
