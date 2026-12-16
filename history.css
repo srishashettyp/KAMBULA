@@ -1,104 +1,29 @@
 
 /* =====================================================
    KAMBULA WEBSITE - HISTORY PAGE
-   Same typography and theme as main style.css
+   Theme: Dark Brown • Antique Gold • Heritage
    ===================================================== */
 
 
 /* ================= HISTORY HERO ================= */
 
-/* ================= HEADER ================= */
-
-.header {
-    width: 100%;
-    min-height: 110px;
-    padding: 10px 4%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-
-    background: rgba(19, 11, 6, 0.96);
-    border-bottom: 1px solid var(--border-gold);
-
-    position: relative;
-    z-index: 100;
-}
-
-/* ================= HEADER ALIGNMENT ================= */
-
-.header {
-    min-height: 150px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px 4%;
-    gap: 20px;
-}
-
-/* Logo and brand */
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    flex-shrink: 0;
-}
-
-.logo img {
-    width: 110px;
-    height: 90px;
-    object-fit: contain;
-}
-
-.logo-text {
-    border-left: 2px solid var(--gold);
-    padding-left: 15px;
-}
-
-.logo-text h2 {
-    color: var(--gold);
-    font-size: 30px;
-    font-family: 'Noto Sans Kannada', sans-serif;
-}
-
-.logo-text span {
-    font-size: 21px;
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
-
-/* Navigation */
-
-.navbar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-}
-
-/* Right side controls */
-
-.header-right {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    flex-shrink: 0;
-}
-
-.header-controls {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
 .history-hero {
+    position: relative;
     min-height: 450px;
+    padding: 80px 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    overflow: hidden;
 
     background-image:
-        linear-gradient(rgba(22,13,8,.65), rgba(22,13,8,.78)),
-        url("file:///F:/Srisha/KAMBULA/images/event-hero.jpeg");
+        linear-gradient(
+            rgba(22, 13, 8, 0.48),
+            rgba(22, 13, 8, 0.78)
+        ),
+        url("../images/event-hero.jpeg");
 
     background-size: cover;
     background-position: center 30%;
@@ -106,31 +31,38 @@
 }
 
 .history-hero-content {
-    max-width: 850px;
-    margin: auto;
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    margin: 0;
     animation: historyFadeUp 0.9s ease;
 }
 
 .history-hero .section-label {
-    color: var(--gold);
+    display: inline-block;
+    color: var(--gold-light);
     font-size: 25px;
     letter-spacing: 2px;
     font-weight: 600;
+    margin-bottom: 5px;
 }
 
 .history-hero h1 {
-    color: var(--gold);
-    font-size: clamp(35px, 4.5vw, 60px);
-    margin: 18spx 0;
+    color: var(--gold-light);
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(38px, 6vw, 68px);
+    margin: 12px 0 18px;
     font-weight: 700;
+    line-height: 1.2;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.7);
 }
 
 .history-hero p {
-    color: var(--cream);
-    font-size: 25px;
-    line-height: 3.0;
-    max-width: 720px;
-    margin: auto;
+    color: var(--text-light);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0;
 }
 
 .history-hero h3 {
@@ -139,8 +71,6 @@
     margin-top: 18px;
     font-weight: 500;
 }
-
-
 
 
 /* ================= COMMON SECTIONS ================= */
@@ -459,6 +389,17 @@
     .history-hero {
         min-height: 370px;
         padding: 70px 20px;
+        justify-content: center;
+        text-align: center;
+        background-position: center 30%;
+    }
+
+    .history-hero-content {
+        margin: auto;
+    }
+
+    .history-hero .section-label {
+        font-size: 13px;
     }
 
     .history-hero h1 {
@@ -467,6 +408,7 @@
 
     .history-hero p {
         font-size: 14px;
+        margin: auto;
     }
 
     .history-section,
