@@ -1,0 +1,456 @@
+
+/* =====================================================
+   KAMBULA WEBSITE - EVENTS PAGE
+   Theme: Dark Brown • Antique Gold • Heritage
+   ===================================================== */
+
+
+/* =====================================================
+   EVENTS HERO SECTION
+   ===================================================== */
+
+.events-hero {
+    position: relative;
+    min-height: 520px;
+    padding: 100px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(22, 13, 8, 0.48),
+            rgba(22, 13, 8, 0.78)
+        ),
+        url("../images/EVENT.jpeg") center 45% / cover no-repeat;
+}
+
+.events-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero-subtitle {
+    display: inline-block;
+    color: var(--gold-light);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0px;
+    margin-bottom: 18px;
+}
+
+.events-hero h1 {
+    font-family: "DM Serif Display", serif;
+    color: var(--gold-light);
+    font-size: clamp(38px, 6vw, 68px);
+    margin-bottom: 18px;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.7);
+}
+
+.events-hero p {
+    color: var(--text-light);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   EVENTS INTRODUCTION
+   ===================================================== */
+
+.events-intro {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 75px 20px 35px;
+    text-align: center;
+}
+
+.section-subtitle {
+    display: block;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.events-intro h2,
+.events-section-heading h2 {
+    font-family: "DM Serif Display", serif;
+    color: var(--gold-light);
+    font-size: clamp(27px, 4vw, 38px);
+    margin-bottom: 15px;
+}
+
+.events-intro p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   EVENT FILTER BUTTONS
+   ===================================================== */
+
+.event-filter-section {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin-bottom: 35px;
+}
+
+.event-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.filter-btn {
+    padding: 11px 25px;
+    border: 1px solid var(--border-gold);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--cream);
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--gold);
+    color: #160d08;
+    border-color: var(--gold);
+}
+
+
+/* =====================================================
+   EVENTS SECTIONS
+   ===================================================== */
+
+.events-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 45px 25px 65px;
+}
+
+.upcoming-section {
+    border-top: 1px solid var(--border-gold);
+    margin-top: 15px;
+}
+
+.events-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.events-section-heading h2 {
+    margin-bottom: 0;
+}
+
+.section-count {
+    color: var(--gold-light);
+    border: 1px solid var(--border-gold);
+    padding: 9px 18px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   EVENT GRID
+   ===================================================== */
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+
+/* =====================================================
+   EVENT CARD
+   ===================================================== */
+
+.event-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =====================================================
+   EVENT IMAGE
+   ===================================================== */
+
+.event-image {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    background: var(--bg-brown);
+}
+
+.event-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.event-card:hover .event-image img {
+    transform: scale(1.06);
+}
+
+
+/* =====================================================
+   EVENT STATUS TAGS
+   ===================================================== */
+
+.status-tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    padding: 7px 13px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    z-index: 2;
+}
+
+.completed-tag {
+    background: #236b42;
+    color: #ffffff;
+    border: 1px solid #54a875;
+}
+
+.upcoming-tag {
+    background: #a87819;
+    color: #ffffff;
+    border: 1px solid #e5bd58;
+}
+
+
+/* =====================================================
+   EVENT DETAILS
+   ===================================================== */
+
+.event-details {
+    padding: 22px 20px 24px;
+}
+
+.event-details h3 {
+    color: var(--gold-light);
+    font-family: "DM Serif Display", serif;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.event-kannada {
+    color: var(--text-muted);
+    font-family: "Noto Sans Kannada", sans-serif;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.event-date {
+    color: var(--cream);
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+
+/* =====================================================
+   VIEW RESULTS LINK
+   ===================================================== */
+
+.results-link {
+    display: inline-block;
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 4px;
+    transition: 0.3s ease;
+}
+
+.results-link:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+    padding-left: 5px;
+}
+
+
+/* =====================================================
+   FILTER VISIBILITY
+   ===================================================== */
+
+.event-card.hidden {
+    display: none;
+}
+
+
+/* =====================================================
+   LIGHT THEME
+   ===================================================== */
+
+body.light .event-card {
+    background: #fffaf1;
+    border-color: rgba(145, 100, 30, 0.35);
+}
+
+body.light .event-details h3,
+body.light .events-intro h2,
+body.light .events-section-heading h2 {
+    color: #805316;
+}
+
+body.light .event-kannada {
+    color: #6b5842;
+}
+
+body.light .event-date {
+    color: #443629;
+}
+
+body.light .filter-btn {
+    color: #51371d;
+}
+
+body.light .filter-btn:hover,
+body.light .filter-btn.active {
+    background: #b98527;
+    color: #ffffff;
+}
+
+body.light .section-count {
+    color: #805316;
+}
+
+
+/* =====================================================
+   TABLET RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 992px) {
+
+    .events-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .events-hero {
+        min-height: 450px;
+    }
+
+    .events-section {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    .events-hero {
+        min-height: 450px;
+        padding: 75px 18px;
+
+        background-position: center 30%;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .events-hero p {
+        font-size: 13px;
+    }
+
+    .events-intro {
+        padding: 55px 20px 25px;
+    }
+
+    .events-intro p {
+        font-size: 13px;
+    }
+
+    .event-filter-section {
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+
+    .event-filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 9px 16px;
+        font-size: 11px;
+    }
+
+    .events-section {
+        padding: 35px 17px 45px;
+    }
+
+    .events-section-heading {
+        margin-bottom: 25px;
+    }
+
+    .events-section-heading h2 {
+        font-size: 27px;
+    }
+
+    .section-count {
+        font-size: 10px;
+        padding: 7px 13px;
+    }
+
+    .events-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .event-image {
+        height: 220px;
+    }
+
+    .event-details {
+        padding: 19px;
+    }
+
+}
+
+
+/* =====================================================
+   EVENTS CSS COMPLETE
+   ===================================================== */
