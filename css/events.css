@@ -37,10 +37,10 @@
 .hero-subtitle {
     display: inline-block;
     color: var(--gold-light);
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 600;
     letter-spacing: 0px;
-    margin-bottom: 18px;
+    margin-bottom: 2px;
 }
 
 .events-hero h1 {
@@ -72,7 +72,7 @@
 .section-subtitle {
     display: block;
     color: var(--gold);
-    font-size: 12px;
+    font-size: 25px;
     font-weight: 600;
     letter-spacing: 3px;
     margin-bottom: 12px;
@@ -88,7 +88,7 @@
 
 .events-intro p {
     color: var(--text-muted);
-    font-size: 14px;
+    font-size: 25px;
     line-height: 1.8;
 }
 
@@ -117,7 +117,7 @@
     border-radius: 30px;
     background: transparent;
     color: var(--cream);
-    font-family: "Poppins", sans-serif;
+    font-family: "DM Serif Display", sans-serif;
     font-size: 13px;
     font-weight: 500;
     cursor: pointer;
@@ -175,9 +175,10 @@
    ===================================================== */
 
 .events-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 28px;
+    display:grid;
+    grid-template-columns: repeat(5, minmax(0, 300px));
+    gap: 40px;
+    
 }
 
 
@@ -270,7 +271,7 @@
 .event-kannada {
     color: var(--text-muted);
     font-family: "Noto Sans Kannada", sans-serif;
-    font-size: 13px;
+    font-size: 20px;
     margin-bottom: 14px;
 }
 
