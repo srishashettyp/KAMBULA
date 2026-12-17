@@ -1,0 +1,639 @@
+
+/* =====================================================
+   KAMBULA - RESULTS PAGE
+   Dark Brown • Antique Gold • Premium Heritage
+   ===================================================== */
+
+
+/* =====================================================
+   RESULTS HERO
+   ===================================================== */
+
+.results-hero {
+    position: relative;
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(
+            rgba(22, 13, 8, 0.78),
+            rgba(22, 13, 8, 0.88)
+        ),
+        url("../images/EVENT.jpeg") center/cover no-repeat;
+
+    border-bottom: 1px solid var(--border-gold);
+}
+
+.results-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+}
+
+.results-eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.results-hero h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 400;
+    color: var(--gold-light);
+    margin-bottom: 15px;
+}
+
+.results-hero p {
+    color: var(--cream);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   MAIN RESULTS SECTION
+   ===================================================== */
+
+.results-page {
+    background: var(--bg-dark);
+    color: var(--text-light);
+    padding: 65px 20px 85px;
+    min-height: 600px;
+}
+
+.results-container {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* =====================================================
+   PAGE HEADING
+   ===================================================== */
+
+.results-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.results-label {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.results-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 400;
+    color: var(--gold-light);
+    margin-bottom: 12px;
+}
+
+.results-heading > p:last-child {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   EVENT SELECTOR
+   ===================================================== */
+
+.event-select-box {
+    max-width: 520px;
+    margin: 0 auto 35px;
+}
+
+.event-select-box label {
+    display: block;
+    color: var(--gold-light);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.event-select-box select {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid var(--border-gold);
+    border-radius: 8px;
+
+    background: var(--bg-card);
+    color: var(--text-light);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.event-select-box select:focus {
+    border-color: var(--gold-light);
+    box-shadow: 0 0 0 3px rgba(245, 184, 46, 0.12);
+}
+
+.event-select-box select option {
+    background: var(--bg-card);
+    color: var(--text-light);
+}
+
+
+/* =====================================================
+   EVENT INFORMATION
+   ===================================================== */
+
+.event-information {
+    display: block;
+    margin-bottom: 50px;
+}
+
+.event-info-top {
+    text-align: center;
+    padding: 28px 20px;
+    margin-bottom: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--bg-card),
+            var(--bg-brown)
+        );
+
+    border: 1px solid var(--border-gold);
+    border-radius: 12px;
+}
+
+.event-info-top h2 {
+    font-family: "DM Serif Display", serif;
+    color: var(--gold-light);
+    font-size: clamp(25px, 4vw, 35px);
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.event-info-top p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.event-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.event-stat {
+    text-align: center;
+    padding: 20px 12px;
+
+    background: var(--bg-card);
+    border: 1px solid rgba(245, 184, 46, 0.22);
+    border-radius: 9px;
+}
+
+.event-stat h3 {
+    font-family: "DM Serif Display", serif;
+    color: var(--gold-light);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.event-stat p {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   CATEGORY FILTER
+   ===================================================== */
+
+.category-filter {
+    margin-bottom: 35px;
+}
+
+.category-filter h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 23px;
+    font-weight: 400;
+    color: var(--gold-light);
+    margin-bottom: 17px;
+}
+
+.category-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.category-btn {
+    padding: 10px 17px;
+
+    background: transparent;
+    border: 1px solid var(--border-gold);
+    border-radius: 6px;
+
+    color: var(--text-muted);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #24140b;
+}
+
+
+/* =====================================================
+   RESULTS CONTENT
+   ===================================================== */
+
+.results-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.result-category {
+    padding: 25px;
+    background: var(--bg-brown);
+
+    border: 1px solid rgba(245, 184, 46, 0.28);
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.result-category:hover {
+    border-color: var(--border-gold);
+}
+
+.result-category-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding-bottom: 17px;
+    margin-bottom: 20px;
+
+    border-bottom: 1px solid rgba(245, 184, 46, 0.25);
+}
+
+.result-category-heading h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--gold-light);
+}
+
+.result-category-heading span {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   WINNER CARDS GRID
+   ===================================================== */
+
+.winners-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.winner-card {
+    position: relative;
+    padding: 21px;
+
+    background: var(--bg-card);
+    border: 1px solid rgba(245, 184, 46, 0.22);
+    border-radius: 9px;
+
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.winner-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--border-gold);
+}
+
+
+/* =====================================================
+   WINNER CARD TOP
+   ===================================================== */
+
+.winner-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.winner-medal {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    border-radius: 50%;
+
+    background: rgba(245, 184, 46, 0.12);
+    font-size: 21px;
+}
+
+.winner-position {
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+/* =====================================================
+   WINNER DETAILS
+   ===================================================== */
+
+.winner-team {
+    color: var(--text-light);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.winner-detail {
+    padding-top: 12px;
+    margin-top: 10px;
+
+    border-top: 1px solid rgba(245, 184, 46, 0.14);
+}
+
+.winner-detail p {
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+.winner-detail strong {
+    color: var(--cream);
+    font-weight: 500;
+}
+
+.winner-performance {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 7px 12px;
+
+    background: rgba(245, 184, 46, 0.10);
+    border: 1px solid rgba(245, 184, 46, 0.25);
+    border-radius: 5px;
+
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   FIRST PLACE
+   ===================================================== */
+
+.winner-card.first-place {
+    border-color: rgba(245, 184, 46, 0.48);
+}
+
+.winner-card.first-place .winner-medal {
+    background: rgba(245, 184, 46, 0.18);
+}
+
+
+/* =====================================================
+   SECOND PLACE
+   ===================================================== */
+
+.winner-card.second-place {
+    border-color: rgba(190, 190, 190, 0.25);
+}
+
+.winner-card.second-place .winner-medal {
+    background: rgba(190, 190, 190, 0.10);
+}
+
+
+/* =====================================================
+   NO RESULTS MESSAGE
+   ===================================================== */
+
+.no-results {
+    text-align: center;
+    padding: 35px 20px;
+
+    color: var(--text-muted);
+    background: var(--bg-card);
+
+    border: 1px dashed var(--border-gold);
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   LIGHT THEME
+   Uses the existing theme variables from style.css
+   ===================================================== */
+
+body.light-theme .results-page {
+    background: var(--bg-dark);
+    color: var(--text-light);
+}
+
+body.light-theme .results-hero {
+    border-bottom-color: var(--border-gold);
+}
+
+body.light-theme .result-category,
+body.light-theme .event-info-top,
+body.light-theme .event-stat,
+body.light-theme .winner-card,
+body.light-theme .event-select-box select {
+    background: var(--bg-card);
+    color: var(--text-light);
+}
+
+
+/* =====================================================
+   TABLET RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .results-page {
+        padding: 55px 20px 70px;
+    }
+
+    .results-hero {
+        min-height: 290px;
+    }
+
+    .result-category {
+        padding: 22px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    .results-hero {
+        min-height: 245px;
+        padding: 55px 18px;
+    }
+
+    .results-eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .results-hero h1 {
+        font-size: 37px;
+    }
+
+    .results-hero-content > p:last-child {
+        font-size: 12px;
+    }
+
+    .results-page {
+        padding: 42px 15px 60px;
+    }
+
+    .results-heading {
+        margin-bottom: 28px;
+    }
+
+    .results-heading h2 {
+        font-size: 29px;
+    }
+
+    .results-heading > p:last-child {
+        font-size: 12px;
+    }
+
+    .event-select-box {
+        margin-bottom: 25px;
+    }
+
+    .event-select-box select {
+        padding: 13px;
+        font-size: 12px;
+    }
+
+    .event-stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .event-stat {
+        padding: 14px;
+    }
+
+    .event-stat h3 {
+        font-size: 22px;
+    }
+
+    .category-filter h3 {
+        font-size: 21px;
+    }
+
+    .category-buttons {
+        gap: 8px;
+    }
+
+    .category-btn {
+        padding: 8px 11px;
+        font-size: 11px;
+    }
+
+    .results-content {
+        gap: 20px;
+    }
+
+    .result-category {
+        padding: 17px;
+    }
+
+    .result-category-heading h3 {
+        font-size: 21px;
+    }
+
+    .winners-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .winner-card {
+        padding: 17px;
+    }
+
+    .winner-team {
+        font-size: 14px;
+    }
+
+    .winner-detail p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+   ===================================================== */
+
+@media (max-width: 380px) {
+
+    .results-hero h1 {
+        font-size: 32px;
+    }
+
+    .result-category {
+        padding: 14px;
+    }
+
+    .category-btn {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+}
