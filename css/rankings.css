@@ -1,0 +1,385 @@
+
+/* =====================================================
+   KAMBULA - RANKINGS PAGE
+   Premium Sports Rankings • Charcoal • Antique Gold
+   ===================================================== */
+
+.rankings-page {
+    min-height: 70vh;
+    padding-bottom: 80px;
+    background: #191919;
+    color: #f5f5f5;
+    font-family: "Poppins", "Noto Sans Kannada", sans-serif;
+}
+
+/* HERO */
+
+.rankings-hero {
+    padding: 65px 5% 55px;
+    background:
+        radial-gradient(ellipse at 80% 10%, rgba(190, 145, 36, 0.13), transparent 38%),
+        linear-gradient(110deg, #292929 0%, #1c1c1c 70%);
+    border-bottom: 1px solid #414141;
+}
+
+.rankings-hero-inner {
+    max-width: 1450px;
+    margin: auto;
+}
+
+.rankings-kicker,
+.ranking-kicker {
+    margin: 0 0 12px;
+    color: #d4af45;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.rankings-hero h1 {
+    margin: 0;
+    color: #fff;
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.rankings-description {
+    margin: 18px 0 0;
+    color: #b5b5b5;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* POINTS INFO */
+
+.points-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+}
+
+.points-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 150px;
+    padding: 13px 17px;
+    border: 1px solid #505050;
+    border-radius: 8px;
+    background: #303030;
+}
+
+.points-item > span {
+    font-size: 22px;
+}
+
+.points-item strong {
+    color: #edc957;
+    font-size: 23px;
+}
+
+.points-item small {
+    color: #b5b5b5;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* MAIN SECTIONS */
+
+.ranking-section {
+    width: 90%;
+    max-width: 1450px;
+    margin: 65px auto 0;
+}
+
+.ranking-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.ranking-heading h2 {
+    margin: 0;
+    color: #fff;
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(32px, 4vw, 45px);
+    font-weight: 400;
+}
+
+.ranking-heading p:last-child {
+    margin: 9px 0 0;
+    color: #b0b0b0;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* CATEGORY */
+
+.ranking-category {
+    margin-bottom: 35px;
+}
+
+.ranking-category h3 {
+    margin: 0 0 13px;
+    padding-left: 13px;
+    border-left: 3px solid #d4af45;
+    color: #e2bf55;
+    font-family: "Noto Sans Kannada", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* TABLE */
+
+.ranking-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #484848;
+    border-radius: 11px;
+    background: #292929;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.20);
+}
+
+.ranking-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.ranking-table thead {
+    background: #383838;
+}
+
+.ranking-table th {
+    padding: 17px 20px;
+    color: #d0b65f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    white-space: nowrap;
+}
+
+.ranking-table td {
+    padding: 16px 20px;
+    border-top: 1px solid #484848;
+    color: #eeeeee;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.ranking-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.ranking-table tbody tr:hover {
+    background: #403a2e;
+}
+
+/* RANK NUMBER */
+
+.ranking-position {
+    width: 75px;
+    color: #e2bf55 !important;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ranking-name {
+    color: #ffffff !important;
+    font-family: "Noto Sans Kannada", sans-serif;
+    font-size: 13px !important;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+.ranking-count {
+    color: #d0d0d0 !important;
+    text-align: center;
+    font-weight: 500;
+}
+
+.ranking-points {
+    color: #edc957 !important;
+    font-size: 15px !important;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* TOP THREE */
+
+.ranking-table tbody tr:nth-child(1) .ranking-position {
+    color: #edc957 !important;
+}
+
+.ranking-table tbody tr:nth-child(2) .ranking-position {
+    color: #d0d0d0 !important;
+}
+
+.ranking-table tbody tr:nth-child(3) .ranking-position {
+    color: #cd956d !important;
+}
+
+/* RACER SECTION */
+
+.racer-section {
+    margin-top: 85px;
+    padding-top: 55px;
+    border-top: 1px solid #48443c;
+}
+
+/* LIGHT THEME */
+
+body.light-theme .rankings-page {
+    background: #f4f1eb;
+    color: #211a12;
+}
+
+body.light-theme .rankings-hero {
+    background:
+        radial-gradient(ellipse at 80% 10%, rgba(190, 145, 36, 0.12), transparent 38%),
+        #eee9df;
+    border-bottom-color: #ddd4c5;
+}
+
+body.light-theme .rankings-hero h1,
+body.light-theme .ranking-heading h2 {
+    color: #211a12;
+}
+
+body.light-theme .rankings-description,
+body.light-theme .ranking-heading p:last-child {
+    color: #766d60;
+}
+
+body.light-theme .points-item {
+    background: rgba(255, 255, 255, 0.65);
+    border-color: #d8cebd;
+}
+
+body.light-theme .points-item small {
+    color: #766d60;
+}
+
+body.light-theme .ranking-category h3 {
+    color: #987522;
+}
+
+body.light-theme .ranking-table-wrap {
+    background: #fff;
+    border-color: #ddd4c5;
+}
+
+body.light-theme .ranking-table thead {
+    background: #e9e3d8;
+}
+
+body.light-theme .ranking-table th {
+    color: #71695e;
+}
+
+body.light-theme .ranking-table td {
+    border-top-color: #e8e1d6;
+    color: #29231b;
+}
+
+body.light-theme .ranking-table tbody tr:hover {
+    background: #f8f4ed;
+}
+
+body.light-theme .ranking-name {
+    color: #29231b !important;
+}
+
+body.light-theme .ranking-count {
+    color: #766d60 !important;
+}
+
+body.light-theme .racer-section {
+    border-top-color: #ddd4c5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .rankings-hero {
+        padding: 45px 5% 40px;
+    }
+
+    .rankings-hero h1 {
+        font-size: clamp(38px, 10vw, 55px);
+    }
+
+    .rankings-description {
+        font-size: 12px;
+    }
+
+    .points-info {
+        gap: 9px;
+    }
+
+    .points-item {
+        flex: 1;
+        min-width: 135px;
+        padding: 11px 12px;
+    }
+
+    .ranking-section {
+        width: 92%;
+        margin-top: 45px;
+    }
+
+    .ranking-heading h2 {
+        font-size: 34px;
+    }
+
+    .ranking-category h3 {
+        font-size: 14px;
+    }
+
+    .ranking-table th {
+        padding: 15px 13px;
+        font-size: 9px;
+    }
+
+    .ranking-table td {
+        padding: 14px 13px;
+    }
+
+    .racer-section {
+        margin-top: 60px;
+        padding-top: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .rankings-hero h1 {
+        font-size: 38px;
+    }
+
+    .rankings-kicker,
+    .ranking-kicker {
+        font-size: 9px;
+        letter-spacing: 1.7px;
+    }
+
+    .ranking-heading h2 {
+        font-size: 30px;
+    }
+
+    .points-item {
+        min-width: 120px;
+    }
+
+    .points-item small {
+        font-size: 8px;
+    }
+}
+ 
