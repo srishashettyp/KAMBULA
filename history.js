@@ -1,20 +1,16 @@
 
 /* =====================================================
    KAMBULA WEBSITE - HISTORY PAGE JAVASCRIPT
-   Features:
-   1. Scroll Reveal Animation
-   2. Timeline Animation
-   3. Image Reveal Animation
-   4. Smooth Scrolling
+   Premium Heritage Animations
    ===================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // Check whether this is the History page
     const historyPage = document.querySelector(".history-hero");
 
     if (!historyPage) return;
 
+    document.body.classList.add("history-page-loaded");
 
     /* ================= SCROLL REVEAL ================= */
 
@@ -24,102 +20,161 @@ document.addEventListener("DOMContentLoaded", () => {
         ".history-text-block, " +
         ".culture-card, " +
         ".timeline-item, " +
-        ".history-image"
+        ".history-image, " +
+        ".category-card"
     );
 
-    revealElements.forEach((element) => {
+    revealElements.forEach((element, index) => {
         element.classList.add("history-reveal");
+
+        if (element.classList.contains("category-card")) {
+            element.style.transitionDelay = `${index * 100}ms`;
+        }
     });
 
+    if ("IntersectionObserver" in window) {
 
-    /* ================= INTERSECTION OBSERVER ================= */
-
-    const observerOptions = {
-        threshold: 0.15,
-        rootMargin: "0px 0px -40px 0px"
-    };
-
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-
-        entries.forEach((entry) => {
-
-            if (entry.isIntersecting) {
-
-                entry.target.classList.add("history-visible");
-
-                observer.unobserve(entry.target);
+        const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("history-visible");
+                        entry.target.classList.add("revealed");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            {
+                threshold: 0.15,
+                rootMargin: "0px 0px -40px 0px"
             }
+        );
 
+        revealElements.forEach(element => {
+            revealObserver.observe(element);
         });
 
-    }, observerOptions);
-
-
-    revealElements.forEach((element) => {
-        revealObserver.observe(element);
-    });
-
+    } else {
+        revealElements.forEach(element => {
+            element.classList.add("history-visible", "revealed");
+        });
+    }
 
     /* ================= TIMELINE ANIMATION ================= */
 
     const timelineItems = document.querySelectorAll(".timeline-item");
 
     timelineItems.forEach((item, index) => {
-
-        item.style.transitionDelay = `${index * 100}ms`;
-
+        item.style.transitionDelay = `${index * 120}ms`;
     });
 
-
-    /* ================= IMAGE HOVER EFFECT ================= */
+    /* ================= IMAGE REVEAL ================= */
 
     const historyImages = document.querySelectorAll(".history-image img");
 
-    historyImages.forEach((image) => {
+    historyImages.forEach(image => {
 
-        image.addEventListener("load", () => {
+        const showImage = () => {
             image.classList.add("image-loaded");
-        });
+        };
+
+        image.addEventListener("load", showImage, { once: true });
 
         if (image.complete) {
-            image.classList.add("image-loaded");
+            showImage();
         }
-
     });
 
+    /* ================= HEADING UNDERLINE ================= */
+
+    const headings = document.querySelectorAll(
+        ".history-heading, .category-heading"
+    );
+
+    if ("IntersectionObserver" in window) {
+
+        const headingObserver = new IntersectionObserver(
+            (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("heading-animated");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            {
+                threshold: 0.5
+            }
+        );
+
+        headings.forEach(heading => {
+            headingObserver.observe(heading);
+        });
+
+    } else {
+        headings.forEach(heading => {
+            heading.classList.add("heading-animated");
+        });
+    }
+
+    /* ================= CARD HOVER EFFECT ================= */
+
+    const categoryCards = document.querySelectorAll(".category-card");
+
+    categoryCards.forEach(card => {
+
+        card.addEventListener("mouseenter", () => {
+            card.classList.add("card-hovered");
+        });
+
+        card.addEventListener("mouseleave", () => {
+            card.classList.remove("card-hovered");
+        });
+
+    });
 
     /* ================= SMOOTH SCROLLING ================= */
 
     const internalLinks = document.querySelectorAll('a[href^="#"]');
 
-    internalLinks.forEach((link) => {
+    internalLinks.forEach(link => {
 
-        link.addEventListener("click", (event) => {
+        link.addEventListener("click", event => {
 
             const targetId = link.getAttribute("href");
 
-            if (targetId === "#") return;
+            if (!targetId || targetId === "#") return;
 
             const targetElement = document.querySelector(targetId);
 
             if (targetElement) {
-
                 event.preventDefault();
 
                 targetElement.scrollIntoView({
                     behavior: "smooth",
                     block: "start"
                 });
-
             }
 
         });
 
     });
 
+    /* ================= BACK TO TOP ================= */
 
-    /* ================= PAGE LOADED ================= */
+    const backToTop = document.querySelector(".back-to-top");
 
-    document.body.classList.add("history-page-loaded");
+    if (backToTop) {
+
+        backToTop.addEventListener("click", () => {
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        });
+
+    }
 
 });
