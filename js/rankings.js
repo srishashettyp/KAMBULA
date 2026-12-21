@@ -272,7 +272,9 @@ function renderAllRankings() {
         typeof sanoorResults === "undefined" ||
         typeof kodangeResults === "undefined" ||
         typeof kakkepadavuResults === "undefined" ||
-        typeof hokkadigoliResults === "undefined"
+        typeof hokkadigoliResults === "undefined" ||
+        typeof baradiResults === "undefined" ||
+        typeof venoorResults === "undefined"
     ) {
 
         console.error("Event results data was not loaded.");
@@ -286,7 +288,9 @@ function renderAllRankings() {
         ...sanoorResults,
         ...kodangeResults,
         ...kakkepadavuResults,
-        ...hokkadigoliResults
+        ...hokkadigoliResults,
+        ...baradiResults,
+        ...venoorResults
 
     ]);
 
