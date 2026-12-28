@@ -1,3 +1,4 @@
+
 /* =====================================================
    KAMBULA WEBSITE
    Mobile Menu • Language • Dark/Light Theme
@@ -67,8 +68,6 @@ if (menuBtn && navbar) {
 
 function setLanguage(language) {
 
-    // Allow only supported languages
-
     if (language !== "en" && language !== "kn") {
         language = "en";
     }
@@ -77,7 +76,7 @@ function setLanguage(language) {
 
     document.documentElement.lang = language;
 
-    // Change all bilingual text
+    // Update bilingual text
 
     document.querySelectorAll("[data-en][data-kn]").forEach(function (element) {
 
@@ -96,9 +95,13 @@ function setLanguage(language) {
     // Save selected language
 
     try {
+
         localStorage.setItem("kambula-language", language);
+
     } catch (error) {
+
         console.warn("Language preference could not be saved.");
+
     }
 
 }
@@ -124,8 +127,6 @@ if (langBtn) {
    ===================================================== */
 
 function setTheme(theme) {
-
-    // Allow only supported themes
 
     if (theme !== "light" && theme !== "dark") {
         theme = "dark";
@@ -160,9 +161,13 @@ function setTheme(theme) {
     // Save selected theme
 
     try {
+
         localStorage.setItem("kambula-theme", theme);
+
     } catch (error) {
+
         console.warn("Theme preference could not be saved.");
+
     }
 
 }
@@ -215,3 +220,4 @@ setTheme(savedTheme);
 /* =====================================================
    KAMBULA SCRIPT COMPLETE
    ===================================================== */
+   
