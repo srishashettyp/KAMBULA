@@ -1,0 +1,494 @@
+/* =====================================================
+   KAMBULA WEBSITE
+   Theme: Dark Brown • Antique Gold • Heritage
+   ===================================================== */
+
+:root {
+    --bg-dark: #160d08;
+    --bg-brown: #24140b;
+    --bg-card: #301d11;
+    --gold: #f5b82e;
+    --gold-light: #ffd36a;
+    --cream: #f7ead7;
+    --text-light: #fff5e8;
+    --text-muted: #cbbba8;
+    --border-gold: rgba(245, 184, 46, 0.55);
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg-dark);
+    color: var(--text-light);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    transition: background 0.3s, color 0.3s;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    min-height: 110px;
+    padding: 10px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: rgba(19, 11, 6, 0.96);
+    border-bottom: 1px solid var(--border-gold);
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 110px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.logo-text {
+    border-left: 2px solid var(--gold);
+    padding-left: 15px;
+}
+
+.logo-text h2 {
+    color: var(--gold);
+    font-size: 30px;
+    font-family: 'Noto Sans Kannada', sans-serif;
+}
+
+.logo-text span {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.navbar a {
+    padding: 10px 11px;
+    border-radius: 30px;
+    font-size: 12.5px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    white-space: nowrap;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--gold);
+    background: rgba(245, 184, 46, 0.15);
+}
+
+/* HEADER RIGHT */
+
+.header-right {
+    flex-shrink: 0;
+}
+
+.header-right p {
+    color: var(--gold);
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* LANGUAGE AND THEME CONTROLS */
+
+.header-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.control-btn {
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.control-btn:hover {
+    background: var(--gold);
+    color: #160d08;
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 540px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 55px 6%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 8, 4, 0.80) 0%,
+            rgba(15, 8, 4, 0.42) 45%,
+            rgba(15, 8, 4, 0.12) 100%
+        ),
+        url("../images/history-hero.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 5px solid var(--gold);
+}
+
+.hero-content {
+    max-width: 550px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-subtitle {
+    font-family: 'DM Serif Display', serif;
+    font-size: 32px;
+    font-style: italic;
+    margin-bottom: 5px;
+    color: var(--cream);
+}
+
+.hero-content h1 {
+    color: var(--gold);
+    font-size: clamp(65px, 9vw, 120px);
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.15;
+    letter-spacing: -4px;
+    font-family: 'DM Serif Display', serif;
+    text-shadow: 3px 4px 8px #000;
+}
+
+.hero-description {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 25px;
+    color: var(--cream);
+    line-height: 1.5;
+    margin-top: 10px;
+    max-width: 500px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    border-radius: 35px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: #1b1008;
+    border: 1px solid var(--gold);
+}
+
+.btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(245, 184, 46, 0.3);
+}
+
+.btn-outline {
+    color: white;
+    border: 2px solid var(--cream);
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.btn-outline:hover {
+    color: var(--gold);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+/* NEXT EVENTS CARD */
+
+.next-events {
+    position: absolute;
+    right: 4%;
+    bottom: 200px;
+    width: 340px;
+    padding: 20px;
+    background: rgba(35, 19, 10, 0.94);
+    border: 2px solid var(--gold);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.next-events h2 {
+    text-align: center;
+    color: var(--gold);
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+.event-preview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    gap: 10px;
+}
+
+.event-item {
+    flex: 1;
+    min-width: 0;
+}
+
+.event-date {
+    color: var(--gold-light);
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.event-item h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.event-item p:last-child {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.event-divider {
+    width: 1px;
+    height: 65px;
+    background: var(--gold);
+    flex-shrink: 0;
+}
+
+.all-events {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: var(--gold);
+    font-size: 13px;
+}
+
+/* SCROLL INDICATOR */
+
+.scroll-down {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 32px;
+}
+
+/* HERITAGE FEATURES */
+
+.heritage {
+    min-height: 210px;
+    padding: 35px 5%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    background:
+        linear-gradient(
+            rgba(28, 14, 7, 0.94),
+            rgba(28, 14, 7, 0.96)
+        ),
+        url("../images/heritage.jpg.jpeg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.heritage-card {
+    text-align: center;
+    padding: 5px 15px;
+    border-right: 1px solid var(--border-gold);
+}
+
+.heritage-card:last-child {
+    border-right: none;
+}
+
+.feature-icon {
+    color: var(--gold);
+    font-size: 43px;
+    margin-bottom: 8px;
+}
+
+.heritage-card h3 {
+    color: var(--gold);
+    font-family: 'DM Serif Display', serif;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.heritage-card p {
+    color: var(--cream);
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.5;
+}
+/* =====================================================
+   KAMBALA — LIGHT MODE
+   Cream • Antique Gold • Dark Brown
+   ===================================================== */
+
+body.light {
+    --bg-dark: #f8f1e5;
+    --bg-brown: #eee1cc;
+    --bg-card: #fffaf1;
+    --gold: #a87516;
+    --gold-light: #c18b25;
+    --cream: #2b1b10;
+    --text-light: #2b1b10;
+    --text-muted: #715d49;
+    --border-gold: rgba(168, 117, 22, 0.4);
+
+    background: var(--bg-dark);
+    color: var(--text-light);
+}
+
+/* Header */
+body.light header,
+body.light .header,
+body.light .navbar {
+    background: #fffaf1;
+    color: #2b1b10;
+}
+
+/* Navigation */
+body.light .navbar a,
+body.light nav a {
+    color: #2b1b10;
+}
+
+body.light .navbar a:hover,
+body.light nav a:hover {
+    color: #a87516;
+}
+
+/* Cards and sections */
+body.light .card,
+body.light .event-card,
+body.light .content-card,
+body.light .feature-card {
+    background: #fffaf1;
+    color: #2b1b10;
+    border-color: rgba(168, 117, 22, 0.3);
+}
+
+/* Headings and paragraphs */
+body.light h1,
+body.light h2,
+body.light h3,
+body.light p {
+    color: inherit;
+}
+
+/* Buttons */
+body.light button,
+body.light .btn {
+    color: #2b1b10;
+}
+
+/* Footer */
+body.light footer {
+    background: #eee1cc;
+    color: #2b1b10;
+}
+
+/* Forms */
+body.light input,
+body.light textarea,
+body.light select {
+    background: #fffaf1;
+    color: #2b1b10;
+    border-color: #c5a66c;
+}
+
+/* Tables */
+body.light table {
+    background: #fffaf1;
+    color: #2b1b10;
+}
+
+body.light th {
+    background: #eee1cc;
+    color: #2b1b10;
+}
+
+body.light td {
+    border-color: #dfcfb3;
+}
