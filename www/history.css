@@ -1,0 +1,825 @@
+
+/* =====================================================
+   KAMBULA WEBSITE - HISTORY PAGE
+   Theme: Dark Brown • Antique Gold • Heritage
+   ===================================================== */
+
+
+/* ================= HISTORY HERO ================= */
+
+.history-hero {
+    position: relative;
+    min-height: 450px;
+    padding: 80px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    overflow: hidden;
+
+    background-image:
+        linear-gradient(
+            rgba(22, 13, 8, 0.48),
+            rgba(22, 13, 8, 0.78)
+        ),
+        url("images/event-hero.jpeg");
+
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+}
+
+.history-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    margin: 0;
+    animation: historyFadeUp 0.9s ease;
+}
+
+.history-hero .section-label {
+    display: inline-block;
+    color: var(--gold-light);
+    font-size: 25px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.history-hero h1 {
+    color: var(--gold-light);
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(38px, 6vw, 68px);
+    margin: 12px 0 18px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.7);
+}
+
+.history-hero p {
+    color: var(--text-light);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0;
+}
+
+.history-hero h3 {
+    color: var(--gold-light);
+    font-size: 18px;
+    margin-top: 18px;
+    font-weight: 500;
+}
+
+
+/* ================= COMMON SECTIONS ================= */
+
+.history-section,
+.timeline-section,
+.culture-section {
+    padding: 75px 7%;
+    background: var(--bg-dark);
+}
+
+.history-alt,
+.timeline-section {
+    background: var(--bg-brown);
+}
+
+.history-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* ================= SECTION LABEL ================= */
+
+.section-label {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+
+/* ================= SECTION HEADING ================= */
+
+.history-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.history-heading h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: var(--gold);
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.history-heading h2::before,
+.history-heading h2::after {
+    content: "";
+    height: 2px;
+    background: var(--gold);
+    flex: 1;
+    max-width: 90px;
+}
+
+.history-heading p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ================= IMAGE + CONTENT ================= */
+
+.history-row {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.history-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.history-image,
+.history-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.history-image {
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid var(--border-gold);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.history-image img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    opacity: 0.65;
+    transform: scale(1.06);
+    transition: opacity 0.9s ease,
+                transform 1s ease;
+}
+
+.history-image img.image-loaded {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.history-image:hover img {
+    transform: scale(1.05);
+}
+
+.history-content h2 {
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.history-content p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* ================= HISTORY TEXT BLOCK ================= */
+
+.history-text-block {
+    max-width: 950px;
+    margin: auto;
+    padding: 30px;
+    background: var(--bg-card);
+    border-left: 3px solid var(--gold);
+    border-radius: 8px;
+}
+
+.history-text-block p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.history-text-block p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ================= TIMELINE ================= */
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 125px;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background: var(--gold);
+    opacity: 0.65;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 125px 1fr;
+    gap: 35px;
+    position: relative;
+    padding-bottom: 35px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-year {
+    color: var(--gold);
+    font-size: 15px;
+    font-weight: 700;
+    text-align: right;
+    padding-right: 20px;
+    position: relative;
+}
+
+.timeline-year::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    top: 3px;
+    width: 13px;
+    height: 13px;
+    background: var(--gold);
+    border: 3px solid var(--bg-brown);
+    border-radius: 50%;
+}
+
+.timeline-content {
+    background: var(--bg-card);
+    padding: 22px;
+    border: 1px solid var(--border-gold);
+    border-radius: 8px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(5px);
+    border-color: var(--gold);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-content h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ================= CULTURAL SIGNIFICANCE ================= */
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.culture-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: 10px;
+    padding: 28px 22px;
+    text-align: center;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.culture-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.culture-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.culture-card h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.culture-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ================= KAMBALA TODAY ================= */
+
+.today-section {
+    padding: 75px 7%;
+    background: var(--bg-brown);
+}
+
+
+/* =====================================================
+   KAMBALA COMPETITION CATEGORIES
+   Dark Brown • Antique Gold
+   ===================================================== */
+
+.category-section {
+    padding: 90px 7%;
+    background: var(--bg-brown);
+    position: relative;
+    overflow: hidden;
+}
+
+.category-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.category-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--gold-light);
+    margin: 15px 0;
+    position: relative;
+    display: inline-block;
+}
+
+.category-heading h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 2px;
+    background: var(--gold);
+    margin: 12px auto 0;
+    transform: scaleX(0);
+    transition: transform 0.7s ease;
+    transform-origin: center;
+}
+
+.category-heading.heading-animated h2::after {
+    transform: scaleX(1);
+}
+
+.category-heading p {
+    color: var(--text-muted);
+    font-family: "Noto Sans Kannada", sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+
+/* ================= CATEGORY CARD ================= */
+
+.category-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 30px;
+    background: linear-gradient(145deg, #382719, #291b12);
+    border: 1px solid var(--border-gold);
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.4s ease,
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.category-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 0;
+    background: var(--gold);
+    transition: height 0.4s ease;
+    z-index: 2;
+}
+
+.category-card:hover,
+.category-card.card-hovered {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3),
+                0 0 15px rgba(190, 157, 91, 0.08);
+}
+
+.category-card:hover::before,
+.category-card.card-hovered::before {
+    height: 100%;
+}
+
+
+/* ================= CATEGORY ICON ================= */
+
+.category-icon {
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(190, 157, 91, 0.12);
+    border: 1px solid var(--border-gold);
+    color: var(--gold-light);
+    font-size: 23px;
+    font-weight: 700;
+    transition: transform 0.4s ease,
+                background 0.4s ease;
+}
+
+.category-card:hover .category-icon {
+    transform: rotate(8deg) scale(1.08);
+    background: rgba(190, 157, 91, 0.2);
+}
+
+
+/* ================= CATEGORY INFORMATION ================= */
+
+.category-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.category-number {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.category-info h3,
+.category-title {
+    display: block;
+    color: var(--gold-light);
+    font-family: "Poppins", "Noto Sans Kannada", sans-serif;
+    font-size: 19px;
+    line-height: 1.6;
+    margin-top: 7px;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   PREMIUM SCROLL REVEAL ANIMATIONS
+   ===================================================== */
+
+.history-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease,
+                transform 0.8s cubic-bezier(.2, .7, .2, 1);
+}
+
+.history-reveal.history-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Timeline slides in from the left */
+
+.timeline-item.history-reveal {
+    transform: translateX(-35px);
+}
+
+.timeline-item.history-reveal.history-visible {
+    transform: translateX(0);
+}
+
+
+/* Category cards appear from below */
+
+.category-card.history-reveal {
+    transform: translateY(35px);
+    transition: opacity 0.7s ease,
+                transform 0.7s cubic-bezier(.2, .7, .2, 1),
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.category-card.history-reveal.history-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.category-card.history-reveal.history-visible:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Animated history heading underline */
+
+.history-heading h2::after {
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.7s ease;
+}
+
+.history-heading.heading-animated h2::after {
+    transform: scaleX(1);
+}
+
+
+/* Image reveal */
+
+.history-image img {
+    will-change: transform;
+}
+
+
+/* Smooth hero entrance */
+
+.history-page-loaded .history-hero-content {
+    animation: historyFadeUp 1s ease both;
+}
+
+
+/* ================= ANIMATION KEYFRAMES ================= */
+
+@keyframes historyFadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+
+    .history-section,
+    .timeline-section,
+    .culture-section,
+    .today-section {
+        padding: 60px 5%;
+    }
+
+    .history-row {
+        gap: 28px;
+    }
+
+    .history-image img {
+        height: 300px;
+    }
+
+    .culture-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 650px) {
+
+    .history-hero {
+        min-height: 370px;
+        padding: 70px 20px;
+        justify-content: center;
+        text-align: center;
+        background-position: center 30%;
+    }
+
+    .history-hero-content {
+        margin: auto;
+    }
+
+    .history-hero .section-label {
+        font-size: 13px;
+    }
+
+    .history-hero h1 {
+        font-size: 35px;
+    }
+
+    .history-hero p {
+        font-size: 14px;
+        margin: auto;
+    }
+
+    .history-section,
+    .timeline-section,
+    .culture-section,
+    .today-section {
+        padding: 50px 20px;
+    }
+
+    .history-row,
+    .history-row.reverse {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .history-image,
+    .history-content {
+        width: 100%;
+    }
+
+    .history-image img {
+        height: 250px;
+    }
+
+    .history-content h2 {
+        font-size: 22px;
+    }
+
+    .history-content p,
+    .history-text-block p {
+        font-size: 14px;
+    }
+
+    .history-heading h2 {
+        font-size: 24px;
+        gap: 8px;
+    }
+
+    .history-heading h2::before,
+    .history-heading h2::after {
+        max-width: 35px;
+    }
+
+    .history-text-block {
+        padding: 22px;
+    }
+
+    .culture-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Mobile timeline */
+
+    .timeline::before {
+        left: 10px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-left: 32px;
+    }
+
+    .timeline-year {
+        text-align: left;
+        padding: 0;
+    }
+
+    .timeline-year::after {
+        left: -28px;
+        right: auto;
+    }
+
+    .timeline-content {
+        padding: 18px;
+    }
+
+
+    /* Mobile categories */
+
+    .category-section {
+        padding: 65px 20px;
+    }
+
+    .category-heading {
+        margin-bottom: 35px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .category-card {
+        padding: 24px 20px;
+        gap: 16px;
+    }
+
+    .category-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 21px;
+    }
+
+    .category-info h3,
+    .category-title {
+        font-size: 17px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 400px) {
+
+    .history-hero h1 {
+        font-size: 30px;
+    }
+
+    .history-content h2 {
+        font-size: 20px;
+    }
+
+    .history-image img {
+        height: 220px;
+    }
+
+    .category-card {
+        padding: 20px 15px;
+        gap: 12px;
+    }
+
+    .category-info h3,
+    .category-title {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =====================================================
+   REDUCED MOTION ACCESSIBILITY
+   ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .history-hero-content,
+    .history-reveal,
+    .history-image img,
+    .category-card,
+    .category-icon,
+    .category-heading h2::after,
+    .history-heading h2::after,
+    .timeline-content,
+    .culture-card {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .history-reveal,
+    .history-reveal.history-visible,
+    .category-card.history-reveal,
+    .category-card.history-reveal.history-visible {
+        opacity: 1;
+        transform: none;
+    }
+
+}
