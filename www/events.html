@@ -1,0 +1,990 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Events | Kambala</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Events CSS -->
+    <link rel="stylesheet" href="css/events.css">
+</head>
+ 
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            <img src="images/logo.jpg.jpeg" alt="Kambala Logo">
+
+            <div class="logo-text">
+                <h2>ಕಂಬಳ</h2>
+                <span>KAMBULA</span>
+            </div>
+        </div>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="index.html" 
+               data-en="⌂ Home" data-kn="⌂ ಮುಖಪುಟ">⌂ Home</a>
+
+            <a href="history.html"
+               data-en="▤ History" data-kn="▤ ಇತಿಹಾಸ">▤ History</a>
+
+            <a href="events.html"  class="active"
+               data-en="▦ Events" data-kn="▦ ಕೂಟಗಳು">▦ Events</a>
+
+            <a href="rankings.html"
+               data-en="🏆 Rankings" data-kn="🏆 ಶ್ರೇಯಾಂಕಗಳು">🏆 Rankings</a>
+
+            <a href="gallery.html"
+               data-en="▧ Gallery" data-kn="▧ ಚಿತ್ರಸಂಪುಟ">▧ Gallery</a>
+
+            <a href="legends.html"
+               data-en="★ Legends" data-kn="★ ದಂತಕಥೆಗಳು">★ Legends</a>
+
+            <a href="about.html"
+               data-en="About" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</a>
+
+            <a href="contact.html"
+               data-en="Contact" data-kn="ಸಂಪರ್ಕ">Contact</a>
+
+        </nav>
+
+
+        <div class="header-right">
+
+            <p data-en="Our Tradition... Our Pride..."
+               data-kn="ನಮ್ಮ ಪರಂಪರೆ... ನಮ್ಮ ಹೆಮ್ಮೆ...">
+                Our Tradition...<br>Our Pride...
+            </p>
+
+            <div class="header-controls">
+
+                <button class="control-btn" id="langBtn">
+                    ಕನ್ನಡ
+                </button>
+
+                <button class="control-btn" id="themeBtn">
+                    ☀
+                </button>
+
+                <button class="menu-btn"
+                        id="menuBtn"
+                        aria-label="Open menu"
+                        aria-expanded="false">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="events-hero">
+
+        <div class="events-hero-content">
+
+            <span class="hero-subtitle"
+                  data-en="THE PRIDE OF TULUNADU"
+                  data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ">
+                THE PRIDE OF TULUNADU
+            </span>
+
+            <h1 data-en="Kambala Events"
+                data-kn="ಕಂಬಳ ಕೂಟಗಳು">
+                Kambala Events
+            </h1>
+
+            <p data-en="Celebrating the spirit, tradition and heritage of Kambala."
+               data-kn="ಕಂಬಳದ ಸಂಭ್ರಮ, ಸಂಪ್ರದಾಯ ಮತ್ತು ಪರಂಪರೆಯನ್ನು ಸಂಭ್ರಮಿಸೋಣ.">
+                Celebrating the spirit, tradition and heritage of Kambala.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EVENT INTRO ================= -->
+
+    <section class="events-intro">
+
+        <span class="section-subtitle"
+              data-en="KAMBALA SEASON 2026–27"
+              data-kn="ಕಂಬಳ ಋತು 2026–27">
+            KAMBALA SEASON 2026–27
+        </span>
+
+        <h2 data-en="Events Calendar"
+            data-kn="ಕಂಬಳ ಕೂಟಗಳ ವೇಳಾಪಟ್ಟಿ">
+            Events Calendar
+        </h2>
+
+        <p data-en="Explore the completed and upcoming Kambala events of the season."
+           data-kn="ಈ ಋತುವಿನ ಮುಕ್ತಾಯಗೊಂಡ ಮತ್ತು ಮುಂಬರುವ ಕಂಬಳ ಕೂಟಗಳ ವಿವರಗಳನ್ನು ವೀಕ್ಷಿಸಿ.">
+            Explore the completed and upcoming Kambala events of the season.
+        </p>
+
+    </section>
+
+
+
+
+    <!-- ================= EVENT FILTERS ================= -->
+
+    <section class="event-filter-section">
+
+        <div class="event-filters">
+
+            <button class="filter-btn active"
+                    data-filter="all"
+                    data-en="All Events"
+                    data-kn="ಎಲ್ಲಾ ಕೂಟಗಳು">
+                All Events
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="completed"
+                    data-en="Completed"
+                    data-kn="ಮುಕ್ತಾಯಗೊಂಡವು">
+                Completed
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="upcoming"
+                    data-en="Upcoming"
+                    data-kn="ಮುಂಬರುವವು">
+                Upcoming
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= COMPLETED EVENTS ================= -->
+
+    <section class="events-section" id="completedEvents">
+
+        <div class="events-section-heading">
+
+            <div>
+                <span class="section-subtitle"
+                      data-en="PAST EVENTS"
+                      data-kn="ಹಿಂದಿನ ಕೂಟಗಳು">
+                    PAST EVENTS
+                </span>
+
+                <h2 data-en="Completed Events"
+                    data-kn="ಮುಕ್ತಾಯಗೊಂಡ ಕಂಬಳ ಕೂಟಗಳು">
+                    Completed Events
+                </h2>
+            </div>
+
+            <span class="section-count"
+                  id="completedCount">
+                6 Events
+            </span>
+
+        </div>
+        
+
+
+        <div class="events-grid">
+
+            <!-- PANAPILA -->
+
+            <article class="event-card"
+                     data-status="completed">
+
+                <div class="event-image">
+                    <img src="images/PANAPILA.jpeg"
+                         alt="Panapila Kambala">
+
+                    <span class="status-tag completed-tag">
+                        COMPLETED
+                    </span>
+                </div>
+
+                <div class="event-details">
+
+                    <h3>Panapila Kambala</h3>
+                    <p class="event-kannada">ಪಣಪಿಲ ಕಂಬಳ</p>
+
+                    <p class="event-date">
+                        07 – 08 November 2026
+                    </p>
+
+                    <a href="panapila-2026 results.html"
+                       class="results-link">
+                        View Results →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- SANOOR -->
+
+            <article class="event-card"
+                     data-status="completed">
+
+                <div class="event-image">
+                    <img src="images/SANOOR.jpeg"
+                         alt="Sanoor Kambala">
+
+                    <span class="status-tag completed-tag">
+                        COMPLETED
+                    </span>
+                </div>
+
+                <div class="event-details">
+
+                    <h3>Sanoor Kambala</h3>
+                    <p class="event-kannada">ಸಾಣೂರು ಕಂಬಳ</p>
+
+                    <p class="event-date">
+                        14 – 15 November 2026
+                    </p>
+
+                    <a href="sanoor-2026 results.html"
+                       class="results-link">
+                        View Results →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- KODANGE -->
+
+            <article class="event-card"
+                     data-status="completed">
+
+                <div class="event-image">
+                    <img src="images/KODANGE.jpeg"
+                         alt="Kodange Kambala">
+
+                    <span class="status-tag completed-tag">
+                        COMPLETED
+                    </span>
+                </div>
+
+                <div class="event-details">
+
+                    <h3>Kodange Kambala</h3>
+                    <p class="event-kannada">ಕೊಡಂಗೆ ಕಂಬಳ</p>
+
+                    <p class="event-date">
+                        21 – 22 November 2026
+                    </p>
+
+                    <a href="kodange-2026 results.html"
+                       class="results-link">
+                        View Results →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- KAKKEPADAVU -->
+
+            <article class="event-card"
+                     data-status="completed">
+
+                <div class="event-image">
+                    <img src="images/KAKKEPADAVU.jpeg"
+                         alt="Kakkepadavu Kambala">
+
+                    <span class="status-tag completed-tag">
+                        COMPLETED
+                    </span>
+                </div>
+
+                <div class="event-details">
+
+                    <h3>Kakkepadavu Kambala</h3>
+                    <p class="event-kannada">ಕಕ್ಕೆಪದವು ಕಂಬಳ</p>
+
+                    <p class="event-date">
+                        28 – 29 November 2026
+                    </p>
+
+                    <a href="kakkepadavu-2026 results.html"
+                       class="results-link">
+                        View Results →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- HOKKADY GOLI -->
+
+            <article class="event-card"
+                     data-status="completed">
+
+                <div class="event-image">
+                    <img src="images/HOKKADYGOLI.jpeg"
+                         alt="Hokkadygoli Kambala">
+
+                    <span class="status-tag completed-tag">
+                        COMPLETED
+                    </span>
+                </div>
+
+                <div class="event-details">
+
+                    <h3>Hokkadygoli Kambala</h3>
+                    <p class="event-kannada">ಹೊಕ್ಕಾಡಿಗೋಳಿ ಕಂಬಳ</p>
+
+                    <p class="event-date">
+                        05 – 06 December 2026
+                    </p>
+
+                    <a href="hokkadygoli-2026 results.html"
+                       class="results-link">
+                        View Results →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- BARADI BEEDU -->
+
+            <article class="event-card"
+                     data-status="completed">
+
+                <div class="event-image">
+                    <img src="images/BARADIBEEDU.jpeg"
+                         alt="Baradi Beedu Kambala">
+
+                    <span class="status-tag completed-tag">
+                        COMPLETED
+                    </span>
+                </div>
+
+                <div class="event-details">
+
+                    <h3>Baradi Beedu Kambala</h3>
+                    <p class="event-kannada">ಬಾರಾಡಿಬೀಡು ಕಂಬಳ</p>
+
+                    <p class="event-date">
+                        12 – 13 December 2026
+                    </p>
+
+                    <a href="baradibeedu-2026 results.html"
+                       class="results-link">
+                        View Results →
+                    </a>
+
+                </div>
+            </article>
+
+             <!-- VENOOR -->
+
+                  <article class="event-card"
+                     data-status="completed">
+
+                <div class="event-image">
+                    <img src="images/VENOOR.jpeg"
+                         alt="Venoor Kambala">
+
+                    <span class="status-tag completed-tag">
+                        COMPLETED
+                    </span>
+                </div>
+
+                <div class="event-details">
+
+                    <h3>Venoor Kambala</h3>
+                    <p class="event-kannada">ವೇಣೂರು ಕಂಬಳ</p>
+
+                    <p class="event-date">
+                        19 – 20 December 2026
+                    </p>
+
+                    <a href="venoor-2026 results.html"
+                       class="results-link">
+                        View Results →
+                    </a>
+
+                </div>
+            </article>
+
+  
+
+    </section>
+
+
+    <!-- ================= UPCOMING EVENTS ================= -->
+
+    <section class="events-section upcoming-section"
+             id="upcomingEvents">
+
+        <div class="events-section-heading">
+
+            <div>
+                <span class="section-subtitle"
+                      data-en="UPCOMING EVENTS"
+                      data-kn="ಮುಂಬರುವ ಕೂಟಗಳು">
+                    UPCOMING EVENTS
+                </span>
+
+                <h2 data-en="Yet To Be Held"
+                    data-kn="ನಡೆಯಬೇಕಿರುವ ಕಂಬಳ ಕೂಟಗಳು">
+                    Yet To Be Held
+                </h2>
+            </div>
+
+            <span class="section-count"
+                  id="upcomingCount">
+                21 Events
+            </span>
+
+        </div>
+
+
+        <div class="events-grid">
+
+
+           
+
+           
+
+            <!-- MULKI -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/MULKI.jpeg"
+                         alt="Mulki Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Mulki Kambala</h3>
+                    <p class="event-kannada">ಮುಲ್ಕಿ ಕಂಬಳ</p>
+                    <p class="event-date">26 – 27 December 2026</p>
+                </div>
+
+            </article>
+
+
+            <!-- BALL MANJA -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/BALLMANJA.jpeg"
+                         alt="Ball Manja Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Ball Manja</h3>
+                    <p class="event-kannada">ಬಳ್ಳಮಂಜ</p>
+                    <p class="event-date">27 December 2026</p>
+                </div>
+
+            </article>
+
+
+            <!-- MANGALURU -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/MANGALURU.jpeg"
+                         alt="Mangaluru Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Mangaluru Kambala</h3>
+                    <p class="event-kannada">ಮಂಗಳೂರು ಕಂಬಳ</p>
+                    <p class="event-date">02 – 03 January 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- MIYAR -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/MIYAR.jpeg"
+                         alt="Miyar Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Miyar Kambala</h3>
+                    <p class="event-kannada">ಮಿಯಾರು ಕಂಬಳ</p>
+                    <p class="event-date">09 – 10 January 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- NARINGANA -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/NARINGANA.jpeg"
+                         alt="Naringana Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Naringana Kambala</h3>
+                    <p class="event-kannada">ನರಿಂಗಾನ ಕಂಬಳ</p>
+                    <p class="event-date">16 – 17 January 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- MOODABIDRE -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/MOODABIDRE.jpeg"
+                         alt="Moodabidre Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Moodabidre Kambala</h3>
+                    <p class="event-kannada">ಮೂಡುಬಿದಿರೆ ಕಂಬಳ</p>
+                    <p class="event-date">23 – 24 January 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- PUTTUR -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/PUTTUR.jpeg"
+                         alt="Puttur Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Puttur Kambala</h3>
+                    <p class="event-kannada">ಪುತ್ತೂರು ಕಂಬಳ</p>
+                    <p class="event-date">30 – 31 January 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- AIKALA -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/AIKALA.jpeg"
+                         alt="Aikala Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Aikala Kambala</h3>
+                    <p class="event-kannada">ಐಕಳ ಕಂಬಳ</p>
+                    <p class="event-date">06 – 07 February 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- JAPPI MOGARU -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/JAPPIMOGERU.jpeg"
+                         alt="Jappi Mogaru Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Jappi Mogaru Kambala</h3>
+                    <p class="event-kannada">ಜಪ್ಪಿನಮೊಗರು ಕಂಬಳ</p>
+                    <p class="event-date">13 – 14 February 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- ADDVE -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/ADDVE.jpeg"
+                         alt="Addve Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Addve Kambala</h3>
+                    <p class="event-kannada">ಅಡ್ವೆ ಕಂಬಳ</p>
+                    <p class="event-date">20 – 21 February 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- VAMANJOOR -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/VAMANJOOR.jpeg"
+                         alt="Vamanjoor Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Vamanjoor Kambala</h3>
+                    <p class="event-kannada">ವಾಮಂಜೂರು ಕಂಬಳ</p>
+                    <p class="event-date">27 – 28 February 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- YERMAL -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/YERMAL.jpeg"
+                         alt="Yermal Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Yermal Kambala</h3>
+                    <p class="event-kannada">ಎರ್ಮಾಳ್ ಕಂಬಳ</p>
+                    <p class="event-date">06 – 07 March 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- BANTWALA -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/BANTWALA.jpeg"
+                         alt="Bantwala Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Bantwala Kambala</h3>
+                    <p class="event-kannada">ಬಂಟ್ವಾಳ ಕಂಬಳ</p>
+                    <p class="event-date">13 – 14 March 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- BANGADI -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/BANGADI.jpeg"
+                         alt="Bangadi Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Bangadi Kambala</h3>
+                    <p class="event-kannada">ಬಂಗಾಡಿ ಕಂಬಳ</p>
+                    <p class="event-date">20 – 21 March 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- UPPINANGADY -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/UPPINANGADY.jpeg"
+                         alt="Uppinanagdy Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Uppinanagdy Kambala</h3>
+                    <p class="event-kannada">ಉಪ್ಪಿನಂಗಡಿ ಕಂಬಳ</p>
+                    <p class="event-date">27 – 28 March 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- GURUPURA -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/GURUPURA.jpeg"
+                         alt="Gurupura Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Gurupura Kambala</h3>
+                    <p class="event-kannada">ಗುರುಪುರ ಕಂಬಳ</p>
+                    <p class="event-date">03 – 04 April 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- BALKUNJE -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/BALKUNJE.jpeg"
+                         alt="Balkunje Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Balkunje Kambala</h3>
+                    <p class="event-kannada">ಬಾಳ್ಕುಂಜೆ ಕಂಬಳ</p>
+                    <p class="event-date">10 – 11 April 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- HAREKALA -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/HAREKALA.jpeg"
+                         alt="Harekala Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Harekala Kambala</h3>
+                    <p class="event-kannada">ಹರೇಕಳ ಕಂಬಳ</p>
+                    <p class="event-date">17 – 18 April 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- BADAGABETTU -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/BADAGABETTU.jpeg"
+                         alt="Badagabettu Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Badagabettu Kambala</h3>
+                    <p class="event-kannada">ಬಡಗಬೆಟ್ಟು ಕಂಬಳ</p>
+                    <p class="event-date">24 – 25 April 2027</p>
+                </div>
+
+            </article>
+
+
+            <!-- KANDANDALI -->
+
+            <article class="event-card"
+                     data-status="upcoming">
+
+                <div class="event-image">
+                    <img src="images/KANDALI.jpeg"
+                         alt="Kandandali Kambala">
+
+                    <span class="status-tag upcoming-tag">
+                        YET TO BE HELD
+                    </span>
+                </div>
+
+                <div class="event-details">
+                    <h3>Kandandali Kambala</h3>
+                    <p class="event-kannada">ಕಡಂದಲಿ ಕಂಬಳ</p>
+                    <p class="event-date">01 – 02 May 2027</p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <img src="images/logo.jpg.jpeg" alt="Kambula Logo">
+            <h3>ಕಂಬಳ | KAMBULA</h3>
+            <p data-en="Our Tradition... Our Pride..."
+               data-kn="ನಮ್ಮ ಪರಂಪರೆ... ನಮ್ಮ ಹೆಮ್ಮೆ...">
+                ನಮ್ಮ ಪರಂಪರೆ... ನಮ್ಮ ಹೆಮ್ಮೆ...
+            </p>
+        </div>
+
+        <div class="footer-links">
+             <a href="history.html"
+               data-en="History" data-kn="ಇತಿಹಾಸ">History</a>
+
+            <a href="events.html"
+               data-en="Events" data-kn="ಕೂಟಗಳು">Events</a>
+
+            <a href="rankings.html"
+               data-en="Rankings" data-kn="ಶ್ರೇಯಾಂಕಗಳು">Rankings</a>
+
+            <a href="gallery.html"
+               data-en="Gallery" data-kn="ಚಿತ್ರಸಂಪುಟ">Gallery</a>
+
+            <a href="legends.html"
+               data-en="Legends" data-kn="ದಂತಕಥೆಗಳು">Legends</a>
+
+            <a href="contact.html"
+               data-en="Contact" data-kn="ಸಂಪರ್ಕ">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026–27 Kambula. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/script.js"></script>
+    <script src="js/events.js"></script>
+
+</body>
+</html>
