@@ -1,124 +1,125 @@
 
 /* =====================================================
-   KAMBULA - EVENTS PAGE
-   Dark Brown • Antique Gold • Heritage
+   KAMBALA — EVENTS PAGE
+   Premium Black & White Sports App Theme
    ===================================================== */
 
 
-/* HERO SECTION — PRESERVED */
+/* PAGE */
 
-.events-hero {
-    position: relative;
-    min-height: 420px;
-    padding: 80px 6%;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    text-align: left;
-    overflow: hidden;
-
-    background:
-        linear-gradient(
-            rgba(22, 13, 8, 0.48),
-            rgba(22, 13, 8, 0.78)
-        ),
-        url("../images/EVENT.jpeg") center 45% / cover no-repeat;
-}
-
-.events-hero-content {
-    position: relative;
-    z-index: 1;
-    max-width: 850px;
-    margin: 0;
-}
-
-.hero-subtitle {
-    color: var(--gold-light);
-    font-size: 15px;
-    font-weight: 600;
-    letter-spacing: 2px;
-}
-
-.events-hero h1 {
-    font-family: "DM Serif Display", serif;
-    color: var(--gold-light);
-    font-size: clamp(38px, 6vw, 65px);
-    margin: 15px 0;
-}
-
-.events-hero p {
-    color: var(--text-light);
-    font-size: 15px;
-    line-height: 1.8;
-}
-
-
-/* INTRODUCTION — PRESERVED */
-
-.events-intro {
-    max-width: 850px;
-    margin: auto;
-    padding: 55px 20px 25px;
-    text-align: center;
-}
-
-.section-subtitle {
-    display: block;
-    color: var(--gold);
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
-}
-
-.events-intro h2 {
-    font-family: "DM Serif Display", serif;
-    color: var(--gold-light);
-    font-size: 36px;
-    margin-bottom: 12px;
-}
-
-.events-intro p {
-    color: var(--text-muted);
-    font-size: 14px;
-    line-height: 1.8;
+.events-page {
+    min-height: 70vh;
+    padding-bottom: 30px;
 }
 
 
 /* =====================================================
-   EVENTS CALENDAR - FILTERS
+   PAGE HEADING
+   ===================================================== */
+
+.events-intro {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 25px 20px;
+    text-align: left;
+}
+
+.events-intro .section-subtitle {
+    display: block;
+    color: #999999;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+.events-intro h1 {
+    color: #FFFFFF;
+    font-family: "DM Serif Display", serif;
+    font-size: 34px;
+    margin: 0 0 7px;
+}
+
+.events-intro p {
+    color: #999999;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* LIGHT MODE */
+
+body.light .events-intro h1 {
+    color: #111111;
+}
+
+body.light .events-intro p,
+body.light .events-intro .section-subtitle {
+    color: #777777;
+}
+
+
+/* =====================================================
+   FILTER BUTTONS
    ===================================================== */
 
 .event-filter-section {
-    display: flex;
-    justify-content: center;
-    padding: 20px 20px 45px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 12px 25px 22px;
 }
 
 .event-filters {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
+    align-items: center;
+    gap: 9px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.event-filters::-webkit-scrollbar {
+    display: none;
 }
 
 .filter-btn {
-    padding: 11px 25px;
-    border: 1px solid var(--border-gold);
-    border-radius: 30px;
-    background: transparent;
-    color: var(--cream);
+    flex-shrink: 0;
+    padding: 9px 19px;
+    border: 1px solid #383838;
+    border-radius: 7px;
+    background: #202020;
+    color: #BBBBBB;
     font-family: "Poppins", sans-serif;
-    font-size: 13px;
+    font-size: 12px;
+    font-weight: 500;
     cursor: pointer;
-    transition: 0.3s ease;
+    transition: 0.2s ease;
 }
 
-.filter-btn:hover,
+.filter-btn:hover {
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
 .filter-btn.active {
-    background: var(--gold);
-    color: #160d08;
-    border-color: var(--gold);
+    background: #FFFFFF;
+    color: #111111;
+    border-color: #FFFFFF;
+}
+
+
+/* LIGHT MODE FILTERS */
+
+body.light .filter-btn {
+    background: #F0F0F0;
+    color: #444444;
+    border-color: #DDDDDD;
+}
+
+body.light .filter-btn.active {
+    background: #111111;
+    color: #FFFFFF;
+    border-color: #111111;
 }
 
 
@@ -127,58 +128,71 @@
    ===================================================== */
 
 .events-section {
-    max-width: 1350px;
+    max-width: 1200px;
     margin: auto;
-    padding: 25px 35px 65px;
+    padding: 15px 25px 30px;
 }
 
 .upcoming-section {
-    border-top: 1px solid var(--border-gold);
-    margin-top: 30px;
-    padding-top: 45px;
+    margin-top: 15px;
+    padding-top: 25px;
+    border-top: 1px solid #303030;
+}
+
+body.light .upcoming-section {
+    border-top-color: #DDDDDD;
 }
 
 
-/* SECTION HEADINGS */
+/* =====================================================
+   SECTION HEADING
+   ===================================================== */
 
 .events-section-heading {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 22px;
-    text-align: center;
-    margin-bottom: 32px;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 17px;
 }
 
 .events-section-heading::before,
 .events-section-heading::after {
-    content: "";
-    height: 1px;
-    flex: 1;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        var(--gold)
-    );
-}
-
-.events-section-heading::after {
-    transform: rotate(180deg);
-}
-
-.events-section-heading .section-subtitle {
     display: none;
 }
 
+.events-section-heading .section-subtitle {
+    display: block;
+    color: #888888;
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
 .events-section-heading h2 {
+    color: #FFFFFF;
     font-family: "DM Serif Display", serif;
-    color: var(--gold-light);
-    font-size: 32px;
+    font-size: 23px;
     margin: 0;
 }
 
 .section-count {
-    display: none;
+    display: block;
+    flex-shrink: 0;
+    color: #AAAAAA;
+    font-size: 11px;
+    font-family: "Poppins", sans-serif;
+}
+
+body.light .events-section-heading h2 {
+    color: #111111;
+}
+
+body.light .events-section-heading .section-subtitle,
+body.light .section-count {
+    color: #777777;
 }
 
 
@@ -188,142 +202,175 @@
 
 .events-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
 }
 
 
 /* =====================================================
-   EVENT CARDS
+   EVENT CARD
    ===================================================== */
 
 .event-card {
     min-width: 0;
-    background: #21150d;
-    border: 1px solid rgba(245, 184, 46, 0.3);
-    border-radius: 14px;
-    overflow: hidden;
-    transition: transform 0.3s ease,
-                border-color 0.3s ease,
-                box-shadow 0.3s ease;
+    padding: 16px;
+    background: #202020;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    transition: border-color 0.2s ease,
+                background 0.2s ease;
 }
 
 .event-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--gold);
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    border-color: #777777;
+    background: #252525;
 }
 
+.event-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 0;
+}
 
-/* EVENT IMAGE */
-
-.event-image {
-    position: relative;
+.event-details > div {
     width: 100%;
-    height: 215px;
-    overflow: hidden;
-    background: var(--bg-brown);
 }
 
-.event-image img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    transition: transform 0.5s ease;
+.event-details h3 {
+    color: #FFFFFF;
+    font-family: "DM Serif Display", serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.35;
+    margin: 0 0 4px;
 }
 
-.event-card:hover .event-image img {
-    transform: scale(1.05);
+.event-kannada {
+    color: #AAAAAA;
+    font-family: "Noto Sans Kannada", sans-serif;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.event-date {
+    color: #999999;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    line-height: 1.6;
+    margin: 0;
 }
 
 
-/* STATUS TAGS */
+/* =====================================================
+   STATUS TAG
+   ===================================================== */
 
 .status-tag {
-    position: absolute;
-    top: 13px;
-    right: 13px;
-    left: auto;
-    z-index: 2;
-    padding: 7px 12px;
-    border-radius: 20px;
+    display: inline-block;
+    position: static;
+    padding: 5px 9px;
+    border-radius: 4px;
     font-family: "Poppins", sans-serif;
-    font-size: 10px;
+    font-size: 9px;
     font-weight: 600;
     letter-spacing: 0.4px;
 }
 
 .completed-tag {
-    background: #16813d;
-    color: white;
-    border: 1px solid #48b96f;
+    background: #183C29;
+    color: #75D99A;
+    border: 1px solid #285C3B;
 }
 
 .upcoming-tag {
-    background: #b98527;
-    color: white;
-    border: 1px solid #e5bd58;
+    background: #303030;
+    color: #DDDDDD;
+    border: 1px solid #555555;
 }
 
 
-/* EVENT DETAILS */
+/* LIGHT MODE STATUS */
 
-.event-details {
-    padding: 19px 20px 21px;
+body.light .completed-tag {
+    background: #E4F4E9;
+    color: #176B36;
+    border-color: #B9DEC5;
 }
 
-.event-details h3 {
-    color: var(--gold-light);
-    font-family: "DM Serif Display", serif;
-    font-size: 20px;
-    margin-bottom: 8px;
-}
-
-.event-kannada {
-    color: var(--cream);
-    font-family: "Noto Sans Kannada", sans-serif;
-    font-size: 14px;
-    margin-bottom: 12px;
-}
-
-.event-date {
-    color: var(--text-muted);
-    font-size: 12px;
-    line-height: 1.8;
-    margin-bottom: 12px;
+body.light .upcoming-tag {
+    background: #EEEEEE;
+    color: #444444;
+    border-color: #CCCCCC;
 }
 
 
-/* RESULTS BUTTON */
+/* =====================================================
+   RESULTS LINK
+   ===================================================== */
 
 .results-link {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    width: fit-content;
-    min-width: 145px;
-    margin: 16px auto 0;
-    padding: 10px 19px;
-    border: 1px solid var(--gold);
-    border-radius: 25px;
-    color: var(--gold-light);
+    width: 100%;
+    padding: 9px 12px;
+    margin-top: 3px;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    color: #FFFFFF;
+    background: transparent;
     font-family: "Poppins", sans-serif;
-    font-size: 12px;
-    font-weight: 600;
+    font-size: 11px;
+    font-weight: 500;
     text-decoration: none;
-    transition: 0.3s ease;
+    transition: 0.2s ease;
 }
 
 .results-link:hover {
-    background: var(--gold);
-    color: #160d08;
+    background: #FFFFFF;
+    color: #111111;
+    border-color: #FFFFFF;
 }
 
 
-/* FILTER VISIBILITY */
+/* LIGHT MODE RESULTS */
+
+body.light .event-card {
+    background: #F0F0F0;
+    border-color: #DDDDDD;
+}
+
+body.light .event-card:hover {
+    background: #EAEAEA;
+    border-color: #AAAAAA;
+}
+
+body.light .event-details h3 {
+    color: #111111;
+}
+
+body.light .event-kannada,
+body.light .event-date {
+    color: #666666;
+}
+
+body.light .results-link {
+    color: #111111;
+    border-color: #BBBBBB;
+}
+
+body.light .results-link:hover {
+    background: #111111;
+    color: #FFFFFF;
+    border-color: #111111;
+}
+
+
+/* =====================================================
+   FILTER VISIBILITY
+   ===================================================== */
 
 .event-card.hidden,
 .events-section.hidden {
@@ -332,148 +379,100 @@
 
 
 /* =====================================================
-   LIGHT THEME
+   TABLET
    ===================================================== */
 
-body.light .event-card {
-    background: #fffaf1;
-    border-color: rgba(145, 100, 30, 0.35);
-}
-
-body.light .event-details h3,
-body.light .events-section-heading h2,
-body.light .events-intro h2 {
-    color: #805316;
-}
-
-body.light .event-kannada {
-    color: #493b2b;
-}
-
-body.light .event-date {
-    color: #6b5842;
-}
-
-body.light .filter-btn {
-    color: #51371d;
-}
-
-body.light .filter-btn.active,
-body.light .filter-btn:hover {
-    background: #b98527;
-    color: white;
-}
-
-
-/* =====================================================
-   TABLET RESPONSIVE
-   ===================================================== */
-
-@media (max-width: 992px) {
-
-    .events-section {
-        padding-left: 22px;
-        padding-right: 22px;
-    }
+@media (max-width: 900px) {
 
     .events-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
     }
 
-    .event-image {
-        height: 190px;
-    }
 }
 
 
 /* =====================================================
-   MOBILE RESPONSIVE
+   MOBILE
    ===================================================== */
 
 @media (max-width: 600px) {
 
-    .events-hero {
-        min-height: 330px;
-        padding: 65px 18px;
-        background-position: center 35%;
-    }
-
-    .events-hero h1 {
-        font-size: 36px;
-    }
-
-    .events-hero p {
-        font-size: 13px;
-    }
-
     .events-intro {
-        padding: 40px 18px 25px;
+        padding: 25px 16px 15px;
     }
 
-    .events-intro h2 {
+    .events-intro h1 {
         font-size: 29px;
     }
 
     .events-intro p {
-        font-size: 13px;
+        font-size: 11px;
     }
 
     .event-filter-section {
-        padding: 15px 12px 30px;
-    }
-
-    .event-filters {
-        gap: 8px;
+        padding: 10px 16px 18px;
     }
 
     .filter-btn {
-        padding: 9px 16px;
+        padding: 8px 16px;
         font-size: 11px;
     }
 
     .events-section {
-        padding: 25px 14px 40px;
+        padding: 12px 14px 25px;
     }
 
     .upcoming-section {
-        margin-top: 20px;
-        padding-top: 35px;
+        margin-top: 12px;
+        padding-top: 20px;
     }
 
     .events-section-heading {
-        gap: 10px;
-        margin-bottom: 24px;
+        margin-bottom: 13px;
     }
 
     .events-section-heading h2 {
-        font-size: 23px;
+        font-size: 21px;
     }
 
-    .events-section-heading::before,
-    .events-section-heading::after {
-        max-width: 45px;
+    .events-section-heading .section-subtitle {
+        font-size: 9px;
+    }
+
+    .section-count {
+        font-size: 10px;
     }
 
     .events-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 13px;
+        grid-template-columns: 1fr;
+        gap: 9px;
     }
 
-    .event-image {
-        height: 135px;
+    .event-card {
+        padding: 13px;
+        border-radius: 8px;
     }
 
     .event-details {
-        padding: 12px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: 10px;
+        row-gap: 9px;
+    }
+
+    .event-details > div {
+        grid-column: 1;
+        grid-row: 1 / span 2;
     }
 
     .event-details h3 {
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .event-kannada {
-        font-size: 12px;
+        font-size: 11px;
+        margin-bottom: 5px;
     }
 
     .event-date {
@@ -481,109 +480,50 @@ body.light .filter-btn:hover {
     }
 
     .status-tag {
-        top: 7px;
-        right: 7px;
-        padding: 5px 7px;
+        grid-column: 2;
+        grid-row: 1;
+        white-space: nowrap;
         font-size: 8px;
+        padding: 5px 7px;
     }
 
     .results-link {
-        min-width: 0;
+        grid-column: 2;
+        grid-row: 2;
+        width: auto;
         padding: 7px 10px;
-        font-size: 10px;
+        margin: 0;
+        white-space: nowrap;
+        font-size: 9px;
     }
+
 }
 
 
 /* SMALL MOBILE */
 
-@media (max-width: 380px) {
-
-    .events-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .event-image {
-        height: 190px;
-    }
-
-}
-
-/* COMPACT EVENT BOXES */
-
-.events-section {
-    max-width: 1250px;
-    padding-left: 25px;
-    padding-right: 25px;
-}
-
-.events-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 18px;
-}
-
-.event-image {
-    height: 155px;
-}
-
-.event-details {
-    padding: 13px 15px 16px;
-}
-
-.event-details h3 {
-    font-size: 17px;
-}
-
-.event-kannada {
-    font-size: 12px;
-}
-
-.event-date {
-    font-size: 11px;
-}
-
-.results-link {
-    min-width: 125px;
-    padding: 6px 14px;
-    font-size: 11px;
-}
-
-/* TABLET */
-
-@media (max-width: 992px) {
-    .events-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 15px;
-    }
-
-    .event-image {
-        height: 145px;
-    }
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-    .events-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-    }
-
-    .event-image {
-        height: 115px;
-    }
+@media (max-width: 360px) {
 
     .event-details {
-        padding: 10px;
+        column-gap: 6px;
     }
 
     .event-details h3 {
         font-size: 14px;
     }
-}
-.events-intro h2,
-.events-section-heading h2,
-.event-details h3,
-.events-hero h1 {
-    font-family: "DM Serif Display", serif;
+
+    .event-date {
+        font-size: 9px;
+    }
+
+    .status-tag {
+        font-size: 7px;
+        padding: 4px 5px;
+    }
+
+    .results-link {
+        font-size: 8px;
+        padding: 6px 7px;
+    }
+
 }
