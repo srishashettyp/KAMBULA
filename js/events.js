@@ -1,33 +1,24 @@
-
 /* =====================================================
-   KAMBULA WEBSITE - EVENTS PAGE
+   KAMBULA - EVENTS PAGE
    Event Filters and Event Counts
    ===================================================== */
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    /* =====================================================
-       ELEMENTS
-       ===================================================== */
-
     const filterButtons = document.querySelectorAll(".filter-btn");
 
-    const eventCards = document.querySelectorAll(".event-card");
-
     const completedSection = document.getElementById("completedEvents");
-
     const upcomingSection = document.getElementById("upcomingEvents");
 
     const completedCount = document.getElementById("completedCount");
-
     const upcomingCount = document.getElementById("upcomingCount");
 
 
-    /* =====================================================
-       UPDATE EVENT COUNTS
-       ===================================================== */
+    /* UPDATE EVENT COUNTS */
 
     function updateEventCounts() {
+
+        const eventCards = document.querySelectorAll(".event-card");
 
         const completedEvents = document.querySelectorAll(
             '.event-card[data-status="completed"]'
@@ -38,46 +29,35 @@ document.addEventListener("DOMContentLoaded", function () {
         ).length;
 
         if (completedCount) {
-
-            completedCount.textContent =
-                completedEvents + " Events";
-
+            completedCount.textContent = completedEvents + " Events";
         }
 
         if (upcomingCount) {
-
-            upcomingCount.textContent =
-                upcomingEvents + " Events";
-
+            upcomingCount.textContent = upcomingEvents + " Events";
         }
-
     }
 
 
-    /* =====================================================
-       EVENT FILTER FUNCTION
-       ===================================================== */
+    /* FILTER EVENTS */
 
     function filterEvents(filter) {
+
+        const eventCards = document.querySelectorAll(".event-card");
 
         eventCards.forEach(function (card) {
 
             const status = card.getAttribute("data-status");
 
             if (filter === "all" || status === filter) {
-
                 card.classList.remove("hidden");
-
             } else {
-
                 card.classList.add("hidden");
-
             }
 
         });
 
 
-        /* Show or hide event sections */
+        /* COUNT VISIBLE EVENTS */
 
         const visibleCompleted = document.querySelectorAll(
             '.event-card[data-status="completed"]:not(.hidden)'
@@ -88,26 +68,22 @@ document.addEventListener("DOMContentLoaded", function () {
         ).length;
 
 
-        if (completedSection) {
+        /* SHOW OR HIDE SECTIONS */
 
+        if (completedSection) {
             completedSection.style.display =
                 visibleCompleted > 0 ? "" : "none";
-
         }
 
         if (upcomingSection) {
-
             upcomingSection.style.display =
                 visibleUpcoming > 0 ? "" : "none";
-
         }
 
     }
 
 
-    /* =====================================================
-       FILTER BUTTON CLICK
-       ===================================================== */
+    /* FILTER BUTTON CLICK */
 
     filterButtons.forEach(function (button) {
 
@@ -115,19 +91,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
             const filter = button.getAttribute("data-filter");
 
-            /* Remove active class */
-
             filterButtons.forEach(function (btn) {
-
                 btn.classList.remove("active");
-
             });
 
-            /* Add active class */
-
             button.classList.add("active");
-
-            /* Apply selected filter */
 
             filterEvents(filter);
 
@@ -136,17 +104,10 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    /* =====================================================
-       INITIAL PAGE LOAD
-       ===================================================== */
+    /* INITIAL PAGE LOAD */
 
     updateEventCounts();
 
     filterEvents("all");
-
-
-    /* =====================================================
-       EVENTS SCRIPT COMPLETE
-       ===================================================== */
 
 });
