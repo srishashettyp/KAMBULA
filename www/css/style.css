@@ -771,13 +771,15 @@ img {
 
     /* HERO */
 
-    .hero {
-        min-height: 480px;
+    /* HERO */
 
-        padding: 45px 22px;
+.hero {
+    min-height: 480px;
 
-        background-position: center center;
-    }
+    padding: 45px 22px;
+
+    background-position: 65% center;
+}
 
     .hero-content {
         max-width: 100%;
