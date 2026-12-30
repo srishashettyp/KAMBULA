@@ -19,52 +19,56 @@
 <body>
 
     <!-- HEADER -->
-    <header class="header">
+    <!-- HEADER -->
+<header class="header">
 
-        <div class="logo">
-            <img src="images/logo.jpg.jpeg" alt="Kambala Logo">
+    <a href="index.html" class="logo">
+        <img src="images/logo.jpg.jpeg" alt="Kambala Logo">
 
-            <div class="logo-text">
-                <h2>ಕಂಬಳ</h2>
-                <span>KAMBULA</span>
-            </div>
+        <div class="logo-text">
+            <h2>ಕಂಬಳ</h2>
+            <span>KAMBALA</span>
+        </div>
+    </a>
+
+    <nav class="navbar" id="navbar">
+
+        <a href="index.html"
+           data-en="Home" data-kn="ಮುಖಪುಟ">Home</a>
+
+        <a href="events.html"
+           data-en="Events" data-kn="ಕೂಟಗಳು">Events</a>
+
+        <a href="rankings.html" class="active"
+           data-en="Rankings" data-kn="ಶ್ರೇಯಾಂಕಗಳು">Rankings</a>
+
+    </nav>
+
+    <div class="header-right">
+
+        <div class="header-controls">
+
+            <button id="langBtn" class="control-btn"
+                    type="button" aria-label="Change language">
+                ಕನ್ನಡ
+            </button>
+
+            <button id="themeBtn" class="control-btn"
+                    type="button" aria-label="Switch theme">
+                ☀
+            </button>
+
+            <button class="menu-btn" id="menuBtn"
+                    type="button" aria-label="Open menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
         </div>
 
-        <nav class="navbar" id="navbar">
+    </div>
 
-            <a href="index.html" data-en="⌂ Home" data-kn="⌂ ಮುಖಪುಟ">⌂ Home</a>
-            <a href="history.html" data-en="▤ History" data-kn="▤ ಇತಿಹಾಸ">▤ History</a>
-            <a href="events.html" data-en="▦ Events" data-kn="▦ ಕೂಟಗಳು">▦ Events</a>
-            <a href="rankings.html" class="active" data-en="🏆 Rankings" data-kn="🏆 ಶ್ರೇಯಾಂಕಗಳು">🏆 Rankings</a>
-            <a href="gallery.html" data-en="▧ Gallery" data-kn="▧ ಚಿತ್ರಸಂಪುಟ">▧ Gallery</a>
-            <a href="legends.html" data-en="★ Legends" data-kn="★ ದಂತಕಥೆಗಳು">★ Legends</a>
-            <a href="about.html" data-en="About" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</a>
-            <a href="contact.html" data-en="Contact" data-kn="ಸಂಪರ್ಕ">Contact</a>
-
-        </nav>
-
-        <div class="header-right">
-
-            <p data-en="Our Tradition... Our Pride..."
-               data-kn="ನಮ್ಮ ಪರಂಪರೆ... ನಮ್ಮ ಹೆಮ್ಮೆ...">
-                Our Tradition...<br>Our Pride...
-            </p>
-
-            <div class="header-controls">
-                <button class="control-btn" id="langBtn">ಕನ್ನಡ</button>
-                <button class="control-btn" id="themeBtn">☀</button>
-
-                <button class="menu-btn"
-                        id="menuBtn"
-                        aria-label="Open menu"
-                        aria-expanded="false">
-                    ☰
-                </button>
-            </div>
-
-        </div>
-
-    </header>
+</header>
 
 
     <main class="rankings-page">
@@ -480,35 +484,61 @@
 
 
     <!-- FOOTER -->
-    <footer class="footer">
+    <!-- FOOTER -->
+<footer class="footer">
 
         <div class="footer-brand">
-            <img src="images/logo.jpg.jpeg" alt="Kambula Logo">
 
-            <h3>ಕಂಬಳ | KAMBULA</h3>
+            <img src="images/logo.jpg.jpeg" alt="KAMBALA Logo">
 
-            <p data-en="Our Tradition... Our Pride..."
-               data-kn="ನಮ್ಮ ಪರಂಪರೆ... ನಮ್ಮ ಹೆಮ್ಮೆ...">
-                ನಮ್ಮ ಪರಂಪರೆ... ನಮ್ಮ ಹೆಮ್ಮೆ...
+            <h2>KAMBALA</h2>
+
+            <p data-en="The Pride of Tulu Nadu"
+               data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ">
+                The Pride of Tulu Nadu
             </p>
+
         </div>
 
         <div class="footer-links">
 
-            <a href="history.html" data-en="History" data-kn="ಇತಿಹಾಸ">History</a>
-            <a href="events.html" data-en="Events" data-kn="ಕೂಟಗಳು">Events</a>
-            <a href="rankings.html" data-en="Rankings" data-kn="ಶ್ರೇಯಾಂಕಗಳು">Rankings</a>
-            <a href="gallery.html" data-en="Gallery" data-kn="ಚಿತ್ರಸಂಪುಟ">Gallery</a>
-            <a href="legends.html" data-en="Legends" data-kn="ದಂತಕಥೆಗಳು">Legends</a>
-            <a href="contact.html" data-en="Contact" data-kn="ಸಂಪರ್ಕ">Contact</a>
+            <a href="events.html">Events</a>
+            <a href="rankings.html">Rankings</a>
+            <a href="more.html">More</a>
 
         </div>
 
         <p class="copyright">
-            © 2026–27 Kambula. All Rights Reserved.
+            © 2026–27 Kambala. Celebrating the tradition of Kambala.
         </p>
 
     </footer>
+
+
+<!-- FIXED BOTTOM NAVIGATION -->
+<nav class="bottom-nav" aria-label="Main navigation">
+
+    <a href="index.html" class="bottom-nav-item">
+        <span>⌂</span>
+        <small>Home</small>
+    </a>
+
+    <a href="events.html" class="bottom-nav-item">
+        <span>▦</span>
+        <small>Events</small>
+    </a>
+
+    <a href="rankings.html" class="bottom-nav-item active">
+        <span>♛</span>
+        <small>Rankings</small>
+    </a>
+
+    <a href="more.html" class="bottom-nav-item">
+        <span>☰</span>
+        <small>More</small>
+    </a>
+
+</nav>
 
 
     <!-- COMMON JS -->
