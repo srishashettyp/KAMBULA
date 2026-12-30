@@ -572,3 +572,9 @@ body.light .ranking-table tbody tr.rank-third .ranking-position {
     }
 
 }
+/* Space for fixed mobile bottom navigation */
+@media (max-width: 768px) {
+    .footer {
+        margin-bottom: 75px;
+    }
+}
