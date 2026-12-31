@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAMBALA | My Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #111;
+            padding-bottom: 85px;
+        }
+
+        body.dark-mode {
+            background: #080808;
+            color: #fff;
+        }
+
+        header {
+            background: #fff;
+            padding: 17px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        body.dark-mode header {
+            background: #080808;
+            color: #fff;
+            border-color: #292929;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .theme-toggle {
+            width: 40px;
+            height: 40px;
+            border: 1px solid #e2e2e2;
+            border-radius: 50%;
+            background: #f2f2f2;
+            color: #111;
+            cursor: pointer;
+            font-size: 22px;
+        }
+
+        body.dark-mode .theme-toggle {
+            background: #202020;
+            border-color: #383838;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 25px 17px;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #888;
+            font-size: 13px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .profile-card,
+        .login-card {
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 15px;
+            padding: 22px;
+            margin-bottom: 20px;
+        }
+
+        .profile-card {
+            text-align: center;
+            padding: 25px 20px;
+        }
+
+        body.dark-mode .profile-card,
+        body.dark-mode .login-card {
+            background: #171717;
+            border-color: #292929;
+        }
+
+        .avatar {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            background: #ededed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 38px;
+            margin: 0 auto 15px;
+        }
+
+        body.dark-mode .avatar {
+            background: #303030;
+        }
+
+        .profile-card h2 {
+            font-size: 19px;
+            margin-bottom: 7px;
+        }
+
+        .profile-card p,
+        .description {
+            color: #888;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .login-card h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .description {
+            margin-bottom: 20px;
+        }
+
+        .login-btn {
+            width: 100%;
+            min-height: 47px;
+            border-radius: 9px;
+            border: 1px solid #111;
+            background: #111;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-bottom: 12px;
+        }
+
+        .login-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        body.dark-mode .login-btn {
+            background: #fff;
+            color: #111;
+            border-color: #fff;
+        }
+
+        .google-btn {
+            background: #fff;
+            color: #111;
+            border: 1px solid #ccc;
+        }
+
+        body.dark-mode .google-btn {
+            background: #202020;
+            color: #fff;
+            border-color: #444;
+        }
+
+        .google-icon {
+            font-weight: 800;
+            margin-right: 8px;
+            font-size: 17px;
+        }
+
+        .field {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ccc;
+            border-radius: 9px;
+            font-size: 14px;
+            margin-bottom: 12px;
+            background: #fff;
+            color: #111;
+        }
+
+        body.dark-mode .field {
+            background: #202020;
+            color: #fff;
+            border-color: #444;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .note {
+            text-align: center;
+            font-size: 11px;
+            color: #999;
+            line-height: 1.5;
+            margin-top: 10px;
+        }
+
+        #statusMessage {
+            font-size: 13px;
+            line-height: 1.5;
+            margin: 12px 0;
+            color: #c07800;
+            overflow-wrap: anywhere;
+        }
+
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #fff;
+            border-top: 1px solid #ddd;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 5px;
+            z-index: 100;
+        }
+
+        body.dark-mode .bottom-nav {
+            background: #080808;
+            border-color: #292929;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: #888;
+            text-align: center;
+            font-size: 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .nav-item span {
+            font-size: 19px;
+        }
+
+        .nav-item.active {
+            color: #111;
+            font-weight: 700;
+        }
+
+        body.dark-mode .nav-item.active {
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">KAMBALA</div>
+
+    <button class="theme-toggle" id="themeToggle"
+        type="button" aria-label="Switch theme">
+        <span id="themeIcon">☾</span>
+    </button>
+</header>
+
+<main class="container">
+
+    <a href="more.html" class="back-link">← Back to More</a>
+
+    <h1>My Profile</h1>
+    <p class="subtitle">Your KAMBALA account</p>
+
+    <div class="profile-card">
+        <div class="avatar">👤</div>
+        <h2 id="profileName">Welcome to KAMBALA</h2>
+        <p id="profileEmail">Sign in to access your profile</p>
+    </div>
+
+    <div class="login-card" id="loginCard">
+
+        <h3>Login to KAMBALA</h3>
+
+        <p class="description">
+            Sign in to keep your account information and
+            preferences available when you reinstall the app.
+        </p>
+
+        <button class="login-btn google-btn"
+            id="googleLogin" type="button">
+            <span class="google-icon">G</span>
+            Continue with Google
+        </button>
+
+        <button class="login-btn"
+            id="phoneLogin" type="button">
+            Continue with Mobile Number
+        </button>
+
+        <div id="phoneSection" class="hidden">
+
+            <input class="field"
+                id="phoneNumber"
+                type="tel"
+                inputmode="numeric"
+                maxlength="10"
+                placeholder="Enter 10-digit mobile number"
+                autocomplete="tel-national">
+
+            <div id="recaptcha-container"></div>
+
+            <button class="login-btn"
+                id="sendOtpBtn" type="button">
+                Send OTP
+            </button>
+
+            <div id="otpSection" class="hidden">
+
+                <input class="field"
+                    id="otpCode"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="one-time-code"
+                    placeholder="Enter 6-digit OTP"
+                    maxlength="6">
+
+                <button class="login-btn"
+                    id="verifyOtpBtn" type="button">
+                    Verify OTP
+                </button>
+
+            </div>
+
+        </div>
+
+        <p id="statusMessage" role="status"></p>
+
+        <p class="note">
+            Your account is linked securely to your sign-in method.
+        </p>
+
+    </div>
+
+    <div class="login-card hidden" id="accountCard">
+
+        <h3>Account Details</h3>
+
+        <p class="description" id="accountDetails"></p>
+
+        <button class="login-btn"
+            id="logoutBtn" type="button">
+            Logout
+        </button>
+
+    </div>
+
+</main>
+
+<nav class="bottom-nav">
+
+    <a href="index.html" class="nav-item">
+        <span>⌂</span>
+        Home
+    </a>
+
+    <a href="events.html" class="nav-item">
+        <span>🏁</span>
+        Events
+    </a>
+
+    <a href="rankings.html" class="nav-item">
+        <span>🏆</span>
+        Rankings
+    </a>
+
+    <a href="more.html" class="nav-item">
+        <span>☰</span>
+        More
+    </a>
+
+</nav>
+
+<script>
+    const themeToggle = document.getElementById("themeToggle");
+
+    function updateThemeIcon() {
+        const isDark = document.body.classList.contains("dark-mode");
+        document.getElementById("themeIcon").textContent =
+            isDark ? "☀" : "☾";
+    }
+
+    themeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+
+        localStorage.setItem(
+            "kambala-theme",
+            document.body.classList.contains("dark-mode")
+                ? "dark" : "light"
+        );
+
+        updateThemeIcon();
+    });
+
+    if (localStorage.getItem("kambala-theme") === "dark") {
+        document.body.classList.add("dark-mode");
+    }
+
+    updateThemeIcon();
+</script>
+
+<script type="module">
+    import { auth, db } from "./js/firebase.js";
+
+    import {
+        GoogleAuthProvider,
+        signInWithPopup,
+        signInWithPhoneNumber,
+        RecaptchaVerifier,
+        onAuthStateChanged,
+        signOut
+    } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+    import {
+        doc,
+        getDoc,
+        setDoc,
+        serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+    const googleLogin = document.getElementById("googleLogin");
+    const phoneLogin = document.getElementById("phoneLogin");
+    const phoneSection = document.getElementById("phoneSection");
+    const phoneNumber = document.getElementById("phoneNumber");
+    const sendOtpBtn = document.getElementById("sendOtpBtn");
+    const otpSection = document.getElementById("otpSection");
+    const otpCode = document.getElementById("otpCode");
+    const verifyOtpBtn = document.getElementById("verifyOtpBtn");
+    const loginCard = document.getElementById("loginCard");
+    const accountCard = document.getElementById("accountCard");
+    const statusMessage = document.getElementById("statusMessage");
+
+    let recaptchaVerifier = null;
+    let confirmationResult = null;
+
+    function showStatus(message) {
+        statusMessage.textContent = message;
+    }
+
+    function setBusy(button, busy, normalText) {
+        button.disabled = busy;
+        button.textContent = busy ? "Please wait..." : normalText;
+    }
+
+    // SAVE USER TO FIRESTORE
+
+    async function saveUserToFirestore(user) {
+
+        const userRef = doc(db, "users", user.uid);
+
+        const existingUser = await getDoc(userRef);
+
+        const userData = {
+            uid: user.uid,
+            name: user.displayName || "",
+            email: user.email || "",
+            phone: user.phoneNumber || "",
+            provider: user.providerData
+                .map(item => item.providerId)
+                .join(", "),
+            updatedAt: serverTimestamp()
+        };
+
+        // Only set createdAt when the document is first created.
+
+        if (!existingUser.exists()) {
+            userData.createdAt = serverTimestamp();
+        }
+
+        await setDoc(userRef, userData, { merge: true });
+
+    }
+
+    // GOOGLE LOGIN
+
+    googleLogin.addEventListener("click", async () => {
+        try {
+            showStatus("Opening Google sign-in...");
+
+            const provider = new GoogleAuthProvider();
+
+            await signInWithPopup(auth, provider);
+
+            showStatus("");
+
+        } catch (error) {
+            console.error(error);
+            showStatus("Google login failed: " + error.message);
+        }
+    });
+
+    // SHOW PHONE LOGIN
+
+    phoneLogin.addEventListener("click", () => {
+        phoneSection.classList.toggle("hidden");
+        showStatus("");
+    });
+
+    // ALLOW ONLY 10 DIGITS
+
+    phoneNumber.addEventListener("input", () => {
+        phoneNumber.value = phoneNumber.value
+            .replace(/\D/g, "")
+            .slice(0, 10);
+    });
+
+    // SEND OTP
+
+    sendOtpBtn.addEventListener("click", async () => {
+
+        const enteredNumber = phoneNumber.value.trim();
+
+        if (!/^[6-9]\d{9}$/.test(enteredNumber)) {
+            showStatus("Enter a valid 10-digit Indian mobile number.");
+            return;
+        }
+
+        const number = "+91" + enteredNumber;
+
+        try {
+            setBusy(sendOtpBtn, true, "Send OTP");
+            showStatus("Preparing phone verification...");
+
+            if (!recaptchaVerifier) {
+                recaptchaVerifier = new RecaptchaVerifier(
+                    auth,
+                    "recaptcha-container",
+                    {
+                        size: "normal"
+                    }
+                );
+
+                await recaptchaVerifier.render();
+            }
+
+            confirmationResult = await signInWithPhoneNumber(
+                auth,
+                number,
+                recaptchaVerifier
+            );
+
+            otpSection.classList.remove("hidden");
+            showStatus("OTP sent. Enter the code received on your phone.");
+
+        } catch (error) {
+            console.error(error);
+            showStatus("Could not send OTP: " + error.message);
+
+            if (recaptchaVerifier) {
+                try {
+                    recaptchaVerifier.clear();
+                } catch (e) {}
+
+                recaptchaVerifier = null;
+                document.getElementById("recaptcha-container").innerHTML = "";
+            }
+
+        } finally {
+            setBusy(sendOtpBtn, false, "Send OTP");
+        }
+    });
+
+    // VERIFY OTP
+
+    verifyOtpBtn.addEventListener("click", async () => {
+
+        const code = otpCode.value.trim();
+
+        if (!confirmationResult) {
+            showStatus("Please request an OTP first.");
+            return;
+        }
+
+        if (!/^\d{6}$/.test(code)) {
+            showStatus("Enter the 6-digit OTP.");
+            return;
+        }
+
+        try {
+            setBusy(verifyOtpBtn, true, "Verify OTP");
+
+            await confirmationResult.confirm(code);
+
+            showStatus("");
+
+        } catch (error) {
+            console.error(error);
+            showStatus("OTP verification failed: " + error.message);
+
+        } finally {
+            setBusy(verifyOtpBtn, false, "Verify OTP");
+        }
+    });
+
+    // UPDATE PROFILE AND SAVE TO FIRESTORE
+
+    onAuthStateChanged(auth, async (user) => {
+
+        if (user) {
+
+            loginCard.classList.add("hidden");
+            accountCard.classList.remove("hidden");
+
+            document.getElementById("profileName").textContent =
+                user.displayName || "KAMBALA Member";
+
+            document.getElementById("profileEmail").textContent =
+                user.email || user.phoneNumber || "Signed in";
+
+            document.getElementById("accountDetails").textContent =
+                "Name: " + (user.displayName || "Not provided") +
+                "\nEmail: " + (user.email || "Not provided") +
+                "\nMobile: " + (user.phoneNumber || "Not provided");
+
+            document.getElementById("accountDetails").style.whiteSpace =
+                "pre-line";
+
+            try {
+                await saveUserToFirestore(user);
+                console.log("KAMBALA user saved to Firestore.");
+            } catch (error) {
+                console.error("Firestore profile save failed:", error);
+                showStatus("Login successful, but profile could not be saved: " + error.message);
+            }
+
+        } else {
+
+            loginCard.classList.remove("hidden");
+            accountCard.classList.add("hidden");
+
+            document.getElementById("profileName").textContent =
+                "Welcome to KAMBALA";
+
+            document.getElementById("profileEmail").textContent =
+                "Sign in to access your profile";
+        }
+    });
+
+    // LOGOUT
+
+    document.getElementById("logoutBtn").addEventListener("click", async () => {
+
+        try {
+            await signOut(auth);
+            showStatus("You have logged out.");
+
+        } catch (error) {
+            showStatus("Logout failed: " + error.message);
+        }
+
+    });
+</script>
+
+</body>
+</html>
