@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264594543284",
+    "project_id": "kambala-live",
+    "storage_bucket": "kambala-live.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264594543284:android:f3f4a961db1c5545ff7de1",
+        "android_client_info": {
+          "package_name": "com.kambala.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPIouWylGAtElaE05_MVy8Ke0Ox-ix2r8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
