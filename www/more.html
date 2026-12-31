@@ -1,0 +1,582 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KAMBALA | More</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #111;
+            padding-bottom: 85px;
+        }
+
+        body.dark-mode {
+            background: #080808;
+            color: #fff;
+        }
+
+        header {
+            background: #fff;
+            color: #111;
+            padding: 17px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        body.dark-mode header {
+            background: #080808;
+            color: #fff;
+            border-color: #292929;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .theme-toggle {
+            width: 40px;
+            height: 40px;
+            border: 1px solid #e2e2e2;
+            border-radius: 50%;
+            background: #f2f2f2;
+            color: #111;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 22px;
+        }
+
+        body.dark-mode .theme-toggle {
+            background: #202020;
+            border-color: #383838;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            padding: 25px 17px;
+        }
+
+        .page-title {
+            font-size: 27px;
+            font-weight: 800;
+            margin-bottom: 7px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 24px;
+        }
+
+        /* PROFILE CARD */
+
+        .profile-card {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 14px;
+            margin-bottom: 27px;
+        }
+
+        body.dark-mode .profile-card {
+            background: #171717;
+            border-color: #292929;
+        }
+
+        .profile-avatar {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: #ededed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 27px;
+            flex-shrink: 0;
+        }
+
+        body.dark-mode .profile-avatar {
+            background: #303030;
+        }
+
+        .profile-info {
+            flex: 1;
+        }
+
+        .profile-info h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .profile-info p {
+            color: #888;
+            font-size: 12px;
+        }
+
+        .profile-arrow {
+            font-size: 22px;
+            color: #888;
+        }
+
+        /* MENU */
+
+        .section-heading {
+            font-size: 13px;
+            color: #888;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .7px;
+            margin-bottom: 12px;
+        }
+
+        .menu-list {
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 13px;
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+
+        body.dark-mode .menu-list {
+            background: #171717;
+            border-color: #292929;
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px;
+            text-decoration: none;
+            color: inherit;
+            border-bottom: 1px solid #ededed;
+            cursor: pointer;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        body.dark-mode .menu-item {
+            border-color: #292929;
+        }
+
+        .menu-item:hover {
+            background: #f7f7f7;
+        }
+
+        body.dark-mode .menu-item:hover {
+            background: #222;
+        }
+
+        .menu-icon {
+            width: 35px;
+            height: 35px;
+            background: #f0f0f0;
+            color: #111;
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        body.dark-mode .menu-icon {
+            background: #303030;
+            color: #fff;
+        }
+
+        .menu-text {
+            flex: 1;
+        }
+
+        .menu-text h3 {
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .menu-text p {
+            font-size: 11px;
+            color: #888;
+        }
+
+        .menu-arrow {
+            color: #999;
+            font-size: 19px;
+        }
+
+        .app-version {
+            text-align: center;
+            color: #999;
+            font-size: 11px;
+            padding: 10px;
+        }
+
+        /* BOTTOM NAVIGATION */
+
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #fff;
+            border-top: 1px solid #ddd;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 5px;
+            z-index: 100;
+        }
+
+        body.dark-mode .bottom-nav {
+            background: #080808;
+            border-color: #292929;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: #888;
+            text-align: center;
+            font-size: 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .nav-item span {
+            font-size: 19px;
+        }
+
+        .nav-item.active {
+            color: #111;
+            font-weight: 700;
+        }
+
+        body.dark-mode .nav-item.active {
+            color: #fff;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">KAMBALA</div>
+
+        <button
+            class="theme-toggle"
+            id="themeToggle"
+            onclick="toggleTheme()"
+            type="button"
+            aria-label="Switch theme">
+            <span id="themeIcon">☾</span>
+        </button>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="container">
+
+        <h1 class="page-title">More</h1>
+
+        <p class="subtitle">
+            Explore more about Kambala
+        </p>
+
+
+        <!-- PROFILE -->
+
+        <div class="profile-card"
+             onclick="location.href='profile.html'"
+             style="cursor:pointer;">
+
+            <div class="profile-avatar">👤</div>
+
+            <div class="profile-info">
+                <h3>My Profile</h3>
+                <p>Login or create your account</p>
+            </div>
+
+            <span class="profile-arrow">›</span>
+
+        </div>
+
+
+        <!-- KAMBALA -->
+
+        <h2 class="section-heading">KAMBALA</h2>
+
+        <div class="menu-list">
+
+            <a href="about.html" class="menu-item">
+
+                <div class="menu-icon">ℹ</div>
+
+                <div class="menu-text">
+                    <h3>About Kambala</h3>
+                    <p>Learn about the tradition and sport</p>
+                </div>
+
+                <span class="menu-arrow">›</span>
+
+            </a>
+
+
+            <a href="gallery.html" class="menu-item">
+
+                <div class="menu-icon">▧</div>
+
+                <div class="menu-text">
+                    <h3>Gallery</h3>
+                    <p>Photos and memorable moments</p>
+                </div>
+
+                <span class="menu-arrow">›</span>
+
+            </a>
+
+        </div>
+
+
+        <!-- APP SETTINGS -->
+
+        <h2 class="section-heading">APP SETTINGS</h2>
+
+        <div class="menu-list">
+
+            <div class="menu-item" onclick="toggleLanguage()">
+
+                <div class="menu-icon">文</div>
+
+                <div class="menu-text">
+                    <h3>Language</h3>
+                    <p id="languageStatus">English</p>
+                </div>
+
+                <span class="menu-arrow">›</span>
+
+            </div>
+
+
+            <div class="menu-item" onclick="shareApp()">
+
+                <div class="menu-icon">↗</div>
+
+                <div class="menu-text">
+                    <h3>Share App</h3>
+                    <p>Share KAMBALA with friends</p>
+                </div>
+
+                <span class="menu-arrow">›</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- SUPPORT -->
+
+        <h2 class="section-heading">SUPPORT</h2>
+
+        <div class="menu-list">
+
+            <a href="contact.html" class="menu-item">
+
+                <div class="menu-icon">✉</div>
+
+                <div class="menu-text">
+                    <h3>Contact Us</h3>
+                    <p>Get in touch with us</p>
+                </div>
+
+                <span class="menu-arrow">›</span>
+
+            </a>
+
+
+            <a href="privacy.html" class="menu-item">
+
+                <div class="menu-icon">♙</div>
+
+                <div class="menu-text">
+                    <h3>Privacy Policy</h3>
+                    <p>Learn how your information is handled</p>
+                </div>
+
+                <span class="menu-arrow">›</span>
+
+            </a>
+
+        </div>
+
+
+        <div class="app-version">
+            KAMBALA App • Version 1.0
+            <br><br>
+            The Pride of Tulu Nadu
+        </div>
+
+    </main>
+
+
+    <!-- BOTTOM NAVIGATION -->
+
+    <nav class="bottom-nav">
+
+        <a href="index.html" class="nav-item">
+            <span>⌂</span>
+            Home
+        </a>
+
+        <a href="events.html" class="nav-item">
+            <span>🏁</span>
+            Events
+        </a>
+
+        <a href="rankings.html" class="nav-item">
+            <span>🏆</span>
+            Rankings
+        </a>
+
+        <a href="more.html" class="nav-item active">
+            <span>☰</span>
+            More
+        </a>
+
+    </nav>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // THEME
+
+        function updateThemeIcon() {
+
+            const isDark =
+                document.body.classList.contains("dark-mode");
+
+            document.getElementById("themeIcon").textContent =
+                isDark ? "☀" : "☾";
+
+        }
+
+        function toggleTheme() {
+
+            document.body.classList.toggle("dark-mode");
+
+            const theme =
+                document.body.classList.contains("dark-mode")
+                    ? "dark"
+                    : "light";
+
+            localStorage.setItem("kambala-theme", theme);
+
+            updateThemeIcon();
+
+        }
+
+        if (localStorage.getItem("kambala-theme") === "dark") {
+            document.body.classList.add("dark-mode");
+        }
+
+        updateThemeIcon();
+
+
+        // LANGUAGE
+
+        function toggleLanguage() {
+
+            const current =
+                localStorage.getItem("kambala-language") || "en";
+
+            const next = current === "en" ? "kn" : "en";
+
+            localStorage.setItem("kambala-language", next);
+
+            document.getElementById("languageStatus").textContent =
+                next === "en" ? "English" : "ಕನ್ನಡ";
+
+            alert(
+                next === "kn"
+                    ? "Kannada selected. Full translation will be added."
+                    : "English selected."
+            );
+
+        }
+
+        const savedLanguage =
+            localStorage.getItem("kambala-language") || "en";
+
+        document.getElementById("languageStatus").textContent =
+            savedLanguage === "kn" ? "ಕನ್ನಡ" : "English";
+
+
+        // SHARE APP
+
+        function shareApp() {
+
+            const shareData = {
+                title: "KAMBALA",
+                text: "Explore Kambala events, rankings and updates.",
+                url: window.location.origin
+            };
+
+            if (navigator.share) {
+
+                navigator.share(shareData).catch(error => {
+                    console.log("Share cancelled:", error);
+                });
+
+            } else if (navigator.clipboard) {
+
+                navigator.clipboard.writeText(
+                    shareData.text + " " + shareData.url
+                ).then(() => {
+                    alert("Share information copied!");
+                });
+
+            } else {
+
+                alert("Sharing is not supported on this device.");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
