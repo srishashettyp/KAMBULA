@@ -8,7 +8,7 @@
 
     <title>KAMBALA | The Pride of Tulunadu</title>
 
-    <meta name="description" content="Explore Kambala events, results, rankings, history and legends.">
+    <meta name="description" content="Explore Kambala events, results and rankings.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,11 +59,13 @@
                     ☀
                 </button>
 
-                <button class="menu-btn" id="menuBtn"
-                        type="button" aria-label="Open menu"
-                        aria-expanded="false">
-                    ☰
-                </button>
+                <a href="notifications.html"
+                   class="control-btn notification-btn"
+                   aria-label="Notifications"
+                   title="Notifications"
+                   style="text-decoration:none;">
+                    🔔
+                </a>
 
             </div>
 
@@ -141,13 +143,17 @@
                         UPCOMING EVENT
                     </p>
 
-                    <h3 data-en="Mangaluru Kambala" data-kn="ಮಂಗಳೂರು ಕಂಬಳ">
-    Mangaluru Kambala
-</h3>
+                    <h3 id="nextEventName"
+                        data-en="Mangaluru Kambala"
+                        data-kn="ಮಂಗಳೂರು ಕಂಬಳ">
+                        Mangaluru Kambala
+                    </h3>
 
-                    <p>02 – 03 January 2027</p>
+                    <p id="nextEventDate">02 – 03 January 2027</p>
 
-                    <span class="event-status">UPCOMING</span>
+                    <span class="event-status" id="nextEventStatus">
+                        UPCOMING
+                    </span>
 
                     <a href="events.html"
                        class="all-events"
@@ -186,42 +192,10 @@
                 race results and announcements.
             </p>
 
-            <a href="events.html" class="btn btn-primary"
+            <a href="notifications.html" class="btn btn-primary"
                data-en="View Updates →"
                data-kn="ಮಾಹಿತಿ ವೀಕ್ಷಿಸಿ →">
                 View Updates →
-            </a>
-
-        </section>
-
-
-        <!-- LEGENDS PREVIEW -->
-        <section class="legends-preview">
-
-            <div class="section-heading">
-
-                <p data-en="HONOURING THE GREATS"
-                   data-kn="ಸಾಧಕರಿಗೆ ಗೌರವ">
-                    HONOURING THE GREATS
-                </p>
-
-                <h2 data-en="Legends of Kambala"
-                    data-kn="ಕಂಬಳದ ದಂತಕಥೆಗಳು">
-                    Legends of Kambala
-                </h2>
-
-            </div>
-
-            <p data-en="Celebrating legendary buffaloes, their owners and racers."
-               data-kn="ಪ್ರಸಿದ್ಧ ಕೋಣಗಳು, ಅವುಗಳ ಮಾಲೀಕರು ಮತ್ತು ಓಟಗಾರರನ್ನು ಗೌರವಿಸುವುದು.">
-                Celebrating legendary buffaloes,
-                their owners and racers.
-            </p>
-
-            <a href="legends.html" class="btn btn-outline"
-               data-en="Explore Legends →"
-               data-kn="ದಂತಕಥೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ →">
-                Explore Legends →
             </a>
 
         </section>
@@ -242,14 +216,6 @@
                data-kn="ತುಳುನಾಡಿನ ಹೆಮ್ಮೆ">
                 The Pride of Tulu Nadu
             </p>
-
-        </div>
-
-        <div class="footer-links">
-
-            <a href="events.html">Events</a>
-            <a href="rankings.html">Rankings</a>
-            <a href="more.html">More</a>
 
         </div>
 
@@ -288,6 +254,102 @@
 
     <!-- JAVASCRIPT -->
     <script src="js/script.js"></script>
+
+    <script>
+
+        // KAMBALA EVENT SCHEDULE
+        // The Home page automatically displays the next event.
+
+        const kambalaEvents = [
+
+            { name: "Panapila Kambala", start: "2026-11-07", end: "2026-11-08" },
+            { name: "Sanoor Kambala", start: "2026-11-14", end: "2026-11-15" },
+            { name: "Kodange Kambala", start: "2026-11-21", end: "2026-11-22" },
+            { name: "Kakkepadavu Kambala", start: "2026-11-28", end: "2026-11-29" },
+            { name: "Hokkadygoli Kambala", start: "2026-12-05", end: "2026-12-06" },
+            { name: "Baradi Beedu Kambala", start: "2026-12-12", end: "2026-12-13" },
+            { name: "Venoor Kambala", start: "2026-12-19", end: "2026-12-20" },
+            { name: "Mulki Kambala", start: "2026-12-26", end: "2026-12-27" },
+            { name: "Mangaluru Kambala", start: "2027-01-02", end: "2027-01-03" },
+            { name: "Miyar Kambala", start: "2027-01-09", end: "2027-01-10" },
+            { name: "Naringana Kambala", start: "2027-01-16", end: "2027-01-17" },
+            { name: "Moodabidre Kambala", start: "2027-01-23", end: "2027-01-24" },
+            { name: "Puttur Kambala", start: "2027-01-30", end: "2027-01-31" },
+            { name: "Aikala Kambala", start: "2027-02-06", end: "2027-02-07" },
+            { name: "Jappi Mogaru Kambala", start: "2027-02-13", end: "2027-02-14" },
+            { name: "Addve Kambala", start: "2027-02-20", end: "2027-02-21" },
+            { name: "Vamanjoor Kambala", start: "2027-02-27", end: "2027-02-28" },
+            { name: "Yermal Kambala", start: "2027-03-06", end: "2027-03-07" },
+            { name: "Bantwala Kambala", start: "2027-03-13", end: "2027-03-14" },
+            { name: "Bangadi Kambala", start: "2027-03-20", end: "2027-03-21" },
+            { name: "Uppinanagdy Kambala", start: "2027-03-27", end: "2027-03-28" },
+            { name: "Gurupura Kambala", start: "2027-04-03", end: "2027-04-04" },
+            { name: "Balkunje Kambala", start: "2027-04-10", end: "2027-04-11" },
+            { name: "Harekala Kambala", start: "2027-04-17", end: "2027-04-18" },
+            { name: "Badagabettu Kambala", start: "2027-04-24", end: "2027-04-25" },
+            { name: "Kandandali Kambala", start: "2027-05-01", end: "2027-05-02" }
+
+        ];
+
+
+        function updateNextKambalaEvent() {
+
+            const today = new Date();
+
+            // Compare dates using local calendar dates.
+            today.setHours(0, 0, 0, 0);
+
+            const nextEvent = kambalaEvents.find(event => {
+
+                const eventEnd = new Date(event.end + "T00:00:00");
+
+                return eventEnd >= today;
+
+            });
+
+            const nameElement = document.getElementById("nextEventName");
+            const dateElement = document.getElementById("nextEventDate");
+            const statusElement = document.getElementById("nextEventStatus");
+
+            if (!nextEvent) {
+
+                nameElement.textContent = "Upcoming Events";
+                nameElement.dataset.en = "Upcoming Events";
+                nameElement.dataset.kn = "ಮುಂಬರುವ ಕೂಟಗಳು";
+
+                dateElement.textContent = "Schedule to be announced";
+
+                statusElement.textContent = "COMING SOON";
+
+                return;
+            }
+
+            const startDate = new Date(nextEvent.start + "T00:00:00");
+            const endDate = new Date(nextEvent.end + "T00:00:00");
+
+            const options = {
+                day: "2-digit",
+                month: "long",
+                year: "numeric"
+            };
+
+            const startText = startDate.toLocaleDateString("en-IN", options);
+            const endText = endDate.toLocaleDateString("en-IN", options);
+
+            nameElement.textContent = nextEvent.name;
+            nameElement.dataset.en = nextEvent.name;
+
+            dateElement.textContent =
+                startText.replace(/ \d{4}$/, "") +
+                " – " + endText;
+
+            statusElement.textContent = "UPCOMING";
+
+        }
+
+        updateNextKambalaEvent();
+
+    </script>
 
 </body>
 </html>
