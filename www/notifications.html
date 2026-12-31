@@ -1,0 +1,608 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KAMBALA | Notifications</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #111;
+            padding-bottom: 85px;
+        }
+
+        body.dark-mode {
+            background: #080808;
+            color: #fff;
+        }
+
+        header {
+            background: #fff;
+            color: #111;
+            padding: 17px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        body.dark-mode header {
+            background: #080808;
+            color: #fff;
+            border-color: #292929;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        /* IMPROVED THEME BUTTON */
+
+        .theme-toggle {
+            width: 40px;
+            height: 40px;
+            border: 1px solid #e2e2e2;
+            border-radius: 50%;
+            background: #f2f2f2;
+            color: #111;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .theme-toggle:hover {
+            background: #e5e5e5;
+            transform: rotate(15deg);
+        }
+
+        .theme-toggle span {
+            font-size: 22px;
+            line-height: 1;
+        }
+
+        body.dark-mode .theme-toggle {
+            background: #202020;
+            border-color: #383838;
+            color: #fff;
+        }
+
+        body.dark-mode .theme-toggle:hover {
+            background: #303030;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            padding: 25px 17px;
+        }
+
+        .page-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: 27px;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 23px;
+        }
+
+        .filters {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .filter-btn {
+            padding: 9px 20px;
+            border: 1px solid #ccc;
+            border-radius: 22px;
+            background: transparent;
+            color: inherit;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .filter-btn.active {
+            background: #111;
+            color: #fff;
+            border-color: #111;
+        }
+
+        body.dark-mode .filter-btn {
+            border-color: #444;
+        }
+
+        body.dark-mode .filter-btn.active {
+            background: #fff;
+            color: #111;
+            border-color: #fff;
+        }
+
+        .notification-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .notification {
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 12px;
+            padding: 17px;
+            cursor: pointer;
+            position: relative;
+        }
+
+        body.dark-mode .notification {
+            background: #171717;
+            border-color: #292929;
+        }
+
+        .notification.unread {
+            border-left: 4px solid #111;
+        }
+
+        body.dark-mode .notification.unread {
+            border-left-color: #fff;
+        }
+
+        .notification-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            gap: 10px;
+        }
+
+        .notification-type {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #777;
+            letter-spacing: .5px;
+        }
+
+        .new-label {
+            font-size: 10px;
+            background: #111;
+            color: #fff;
+            padding: 4px 9px;
+            border-radius: 12px;
+            font-weight: 700;
+        }
+
+        body.dark-mode .new-label {
+            background: #fff;
+            color: #111;
+        }
+
+        .notification h3 {
+            font-size: 16px;
+            margin-bottom: 7px;
+        }
+
+        .notification p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .notification-time {
+            font-size: 11px;
+            color: #999;
+            margin-top: 13px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 55px 15px;
+            color: #888;
+            display: none;
+        }
+
+        .empty-state .icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .empty-state h3 {
+            color: inherit;
+            margin-bottom: 7px;
+        }
+
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #fff;
+            border-top: 1px solid #ddd;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 5px;
+            z-index: 100;
+        }
+
+        body.dark-mode .bottom-nav {
+            background: #080808;
+            border-color: #292929;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: #888;
+            text-align: center;
+            font-size: 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .nav-item span {
+            font-size: 19px;
+        }
+
+        .nav-item.active {
+            color: #111;
+            font-weight: 700;
+        }
+
+        body.dark-mode .nav-item.active {
+            color: #fff;
+        }
+
+        @media (max-width: 480px) {
+            .theme-toggle {
+                width: 37px;
+                height: 37px;
+            }
+
+            .theme-toggle span {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">KAMBALA</div>
+
+        <div class="header-actions">
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                onclick="toggleTheme()"
+                aria-label="Switch theme"
+                title="Switch theme"
+                type="button">
+
+                <span id="themeIcon">☾</span>
+
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="page-heading">
+            <h1>Notifications</h1>
+            <span>🔔</span>
+        </div>
+
+        <p class="subtitle">
+            Latest announcements and important updates
+        </p>
+
+        <div class="filters">
+
+            <button class="filter-btn active"
+                onclick="filterNotifications('all', this)">
+                All
+            </button>
+
+            <button class="filter-btn"
+                onclick="filterNotifications('unread', this)">
+                Unread
+            </button>
+
+        </div>
+
+        <div class="notification-list" id="notificationList">
+            <!-- Notification cards appear here -->
+        </div>
+
+        <div class="empty-state" id="emptyState">
+            <div class="icon">🔕</div>
+            <h3>No notifications</h3>
+            <p>You're all caught up!</p>
+        </div>
+
+    </main>
+
+    <nav class="bottom-nav">
+
+        <a href="index.html" class="nav-item">
+            <span>⌂</span>
+            Home
+        </a>
+
+        <a href="events.html" class="nav-item">
+            <span>🏁</span>
+            Events
+        </a>
+
+        <a href="rankings.html" class="nav-item">
+            <span>🏆</span>
+            Rankings
+        </a>
+
+        <a href="more.html" class="nav-item">
+            <span>☰</span>
+            More
+        </a>
+
+    </nav>
+
+    <script type="module">
+
+        import {
+            collection,
+            query,
+            orderBy,
+            onSnapshot
+        } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+        import { db } from "./js/firebase.js";
+
+        let notifications = [];
+        let currentFilter = "all";
+
+        // READ STATUS
+
+        function getReadIds() {
+            return JSON.parse(
+                localStorage.getItem("kambala-read-notifications") || "[]"
+            );
+        }
+
+        function saveReadIds(ids) {
+            localStorage.setItem(
+                "kambala-read-notifications",
+                JSON.stringify(ids)
+            );
+        }
+
+        // FORMAT TIME
+
+        function formatTime(timestamp) {
+            if (!timestamp) return "KAMBALA announcement";
+
+            const date = timestamp.toDate
+                ? timestamp.toDate()
+                : new Date(timestamp);
+
+            return date.toLocaleString("en-IN", {
+                day: "numeric",
+                month: "short",
+                year: "numeric",
+                hour: "numeric",
+                minute: "2-digit"
+            });
+        }
+
+        // RENDER NOTIFICATIONS
+
+        function renderNotifications() {
+
+            const list = document.getElementById("notificationList");
+            const empty = document.getElementById("emptyState");
+            const readIds = getReadIds();
+
+            list.innerHTML = "";
+
+            const filtered = notifications.filter(item => {
+                return currentFilter === "all" ||
+                    !readIds.includes(item.id);
+            });
+
+            if (filtered.length === 0) {
+                empty.style.display = "block";
+                return;
+            }
+
+            empty.style.display = "none";
+
+            filtered.forEach(item => {
+
+                const isRead = readIds.includes(item.id);
+
+                const card = document.createElement("div");
+
+                card.className = "notification" +
+                    (isRead ? "" : " unread");
+
+                const top = document.createElement("div");
+                top.className = "notification-top";
+
+                const type = document.createElement("span");
+                type.className = "notification-type";
+                type.textContent = item.type || "Announcement";
+
+                top.appendChild(type);
+
+                if (!isRead) {
+                    const badge = document.createElement("span");
+                    badge.className = "new-label";
+                    badge.textContent = "NEW";
+                    top.appendChild(badge);
+                }
+
+                const title = document.createElement("h3");
+                title.textContent = item.title || "KAMBALA Update";
+
+                const message = document.createElement("p");
+                message.textContent = item.message || "";
+
+                const time = document.createElement("div");
+                time.className = "notification-time";
+                time.textContent = formatTime(item.createdAt);
+
+                card.append(top, title, message, time);
+
+                card.addEventListener("click", () => {
+
+                    const updatedIds = getReadIds();
+
+                    if (!updatedIds.includes(item.id)) {
+                        updatedIds.push(item.id);
+                        saveReadIds(updatedIds);
+                    }
+
+                    renderNotifications();
+
+                });
+
+                list.appendChild(card);
+
+            });
+
+        }
+
+        // ALL / UNREAD FILTER
+
+        window.filterNotifications = function(filter, button) {
+
+            currentFilter = filter;
+
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            renderNotifications();
+
+        };
+
+        // UPDATE THEME ICON
+
+        function updateThemeIcon() {
+
+            const icon = document.getElementById("themeIcon");
+            const button = document.getElementById("themeToggle");
+
+            const isDark = document.body.classList.contains("dark-mode");
+
+            if (isDark) {
+                icon.textContent = "☀";
+                button.setAttribute("aria-label", "Switch to light mode");
+                button.setAttribute("title", "Switch to light mode");
+            } else {
+                icon.textContent = "☾";
+                button.setAttribute("aria-label", "Switch to dark mode");
+                button.setAttribute("title", "Switch to dark mode");
+            }
+
+        }
+
+        // LIGHT / DARK THEME
+
+        window.toggleTheme = function() {
+
+            document.body.classList.toggle("dark-mode");
+
+            const theme = document.body.classList.contains("dark-mode")
+                ? "dark"
+                : "light";
+
+            localStorage.setItem("kambala-theme", theme);
+
+            updateThemeIcon();
+
+        };
+
+        // LOAD SAVED THEME
+
+        if (localStorage.getItem("kambala-theme") === "dark") {
+            document.body.classList.add("dark-mode");
+        }
+
+        updateThemeIcon();
+
+        // FIREBASE REAL-TIME NOTIFICATIONS
+
+        const notificationsQuery = query(
+            collection(db, "notifications"),
+            orderBy("createdAt", "desc")
+        );
+
+        onSnapshot(
+            notificationsQuery,
+
+            snapshot => {
+
+                notifications = snapshot.docs.map(doc => ({
+                    id: doc.id,
+                    ...doc.data()
+                }));
+
+                renderNotifications();
+
+            },
+
+            error => {
+
+                console.error("Notification loading error:", error);
+
+                document.getElementById("notificationList").innerHTML = "";
+
+                document.getElementById("emptyState").style.display = "block";
+
+                document.querySelector("#emptyState h3").textContent =
+                    "Unable to load notifications";
+
+                document.querySelector("#emptyState p").textContent =
+                    "Please check your connection and try again.";
+
+            }
+        );
+
+    </script>
+
+</body>
+</html>
